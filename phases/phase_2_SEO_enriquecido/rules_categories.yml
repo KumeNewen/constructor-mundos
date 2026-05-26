@@ -2664,3 +2664,177 @@ EDICIONES_LIMITADAS:
       keywords:
         - wicked
         - elphaba
+
+    Ravensburger:
+      add_category_path:
+        - Juegos de Mesa
+      keywords:
+        - ravensburger
+
+    Disney_Villainous:
+      add_category_path:
+        - Juegos de Mesa
+        - Disney Villains
+      keywords:
+        - disney villainous
+        - villainous
+
+    Magic_The_Gathering:
+      add_category_path:
+        - Trading Card Games
+        - Magic The Gathering
+      keywords:
+        - magic the gathering
+        - mtg
+        - planeswalker
+
+    Play_Booster:
+      add_category_path:
+        - Trading Card Games
+        - Booster Packs
+      keywords:
+        - play booster
+
+    Collector_Booster:
+      add_category_path:
+        - Trading Card Games
+        - Booster Packs
+      keywords:
+        - collector booster
+
+    Bundle:
+      add_category_path:
+        - Trading Card Games
+        - Bundles
+      keywords:
+        - bundle
+
+    Commander:
+      add_category_path:
+        - Trading Card Games
+        - Commander
+      keywords:
+        - commander deck
+        - commander
+
+    Starter_Deck:
+      add_category_path:
+        - Trading Card Games
+        - Starter Decks
+      keywords:
+        - starter deck
+
+    Display:
+      add_category_path:
+        - Trading Card Games
+        - Displays
+      keywords:
+        - display box
+        - booster display
+        - display
+
+    Disney_Lorcana:
+      add_category_path:
+        - Trading Card Games
+        - Disney Lorcana
+      keywords:
+        - lorcana
+        - disney lorcana
+
+    Pokemon_TCG:
+      add_category_path:
+        - Trading Card Games
+        - Pokémon TCG
+      keywords:
+        - pokemon tcg
+        - elite trainer box
+        - etb
+
+    Yu_Gi_Oh:
+      add_category_path:
+        - Trading Card Games
+        - Yu-Gi-Oh!
+      keywords:
+        - yu-gi-oh
+        - yugioh
+
+    One_Piece_Card_Game:
+      add_category_path:
+        - Trading Card Games
+        - One Piece Card Game
+      keywords:
+        - one piece card game
+        - op-01
+        - op-02
+
+    Digimon_Card_Game:
+      add_category_path:
+        - Trading Card Games
+        - Digimon Card Game
+      keywords:
+        - digimon card game
+
+    Fairy_Tail:
+      add_category_path:
+        - Anime
+        - Fairy Tail
+      keywords:
+        - fairy tail
+        - natsu
+        - erza
+
+    Bluey:
+      add_category_path:
+        - Series
+        - Bluey
+      keywords:
+        - bluey
+
+    Kyoto_No_Neko:
+      add_category_path:
+        - Juegos de Mesa
+      keywords:
+        - kyoto no neko
+
+    Funko_Soda:
+      add_category_path:
+        - Funko
+        - Funko Soda
+      keywords:
+        - funko soda
+
+    Loungefly:
+      add_category_path:
+        - Moda Geek
+        - Loungefly
+      keywords:
+        - loungefly
+
+    Tamagotchi:
+      add_category_path:
+        - Electrónica
+        - Tamagotchi
+      keywords:
+        - tamagotchi
+
+    Nanoblock:
+      add_category_path:
+        - Construcción
+        - Nanoblock
+      keywords:
+        - nanoblock
+
+    Warhammer:
+      add_category_path:
+        - Warhammer
+      keywords:
+        - warhammer
+        - warhammer 40k
+
+    Dungeons_and_Dragons:
+      add_category_path:
+        - Dragones y Mazmorras
+      keywords:
+        - dungeons and dragons
+        - d&d
+
