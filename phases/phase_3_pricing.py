@@ -104,9 +104,9 @@ def main():
             continue
 
         if pvp < 25:
-            factor = 0.85
+            factor = 0.83
         elif pvp < 60:
-            factor = 0.85
+            factor = 0.83
         elif pvp < 120:
             factor = 0.83
         elif pvp < 200:
