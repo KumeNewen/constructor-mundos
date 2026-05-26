@@ -1,0 +1,15 @@
+[1/15] OK 889698575874 | theme='Disney' -> BG_1200x1200_DISNEY_KUME_NEO.png
+[2/15] OK 889698807654 | theme='Marvel' -> BG_1200x1200_COMICS_KUME_NEO.png
+[3/15] OK 889698838399 | theme='Sin categorizar' -> BG_1200x1200_SERIES_KUME_NEO.png
+[4/15] OK 889698838047 | theme='Anime' -> BG_1200x1200_ANIME_KUME_NEO.png
+[5/15] OK 889698809504 | theme='Disney' -> BG_1200x1200_DISNEY_KUME_NEO.png
+[6/15] OK 889698809511 | theme='Disney' -> BG_1200x1200_DISNEY_KUME_NEO.png
+[7/15] OK 889698808781 | theme='Películas' -> BG_1200x1200_PELICULAS_KUME_NEO.png
+[8/15] OK 889698836906 | theme='Anime' -> BG_1200x1200_ANIME_KUME_NEO.png
+[9/15] ERROR remove.bg: Remove.bg falló (402): {"errors": [{"title": "Insufficient credits", "code": "insufficient_credits"}]}
+[10/15] ERROR remove.bg: Remove.bg falló (402): {"errors": [{"title": "Insufficient credits", "code": "insufficient_credits"}]}
+[11/15] ERROR remove.bg: Remove.bg falló (402): {"errors": [{"title": "Insufficient credits", "code": "insufficient_credits"}]}
+[12/15] ERROR remove.bg: Remove.bg falló (402): {"errors": [{"title": "Insufficient credits", "code": "insufficient_credits"}]}
+[13/15] ERROR remove.bg: Remove.bg falló (402): {"errors": [{"title": "Insufficient credits", "code": "insufficient_credits"}]}
+[14/15] ERROR remove.bg: Remove.bg falló (402): {"errors": [{"title": "Insufficient credits", "code": "insufficient_credits"}]}
+[15/15] ERROR remove.bg: Remove.bg falló (402): {"errors": [{"title": "Insufficient credits", "code": "insufficient_credits"}]}

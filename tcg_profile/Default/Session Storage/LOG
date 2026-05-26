@@ -1,0 +1,17 @@
+2026/05/07-13:42:31.704 20c4 Reusing MANIFEST C:\Users\maria\Desktop\Kume WorldBuilder\tcg_profile\Default\Session Storage/MANIFEST-000001
+2026/05/07-13:42:31.709 20c4 Recovering log #59
+2026/05/07-13:42:31.732 20c4 Reusing old log C:\Users\maria\Desktop\Kume WorldBuilder\tcg_profile\Default\Session Storage/000059.log 
+2026/05/07-13:43:10.750 20c4 Level-0 table #63: started
+2026/05/07-13:43:10.764 20c4 Level-0 table #63: 27095 bytes OK
+2026/05/07-13:43:10.769 20c4 Delete type=0 #59
+2026/05/07-13:43:10.772 20c4 Compacting 4@0 + 1@1 files
+2026/05/07-13:43:10.791 20c4 Generated table #64@0: 802 keys, 23098 bytes
+2026/05/07-13:43:10.792 20c4 Compacted 4@0 + 1@1 files => 23098 bytes
+2026/05/07-13:43:10.796 20c4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/05/07-13:43:10.801 20c4 Delete type=2 #53
+2026/05/07-13:43:10.801 20c4 Delete type=2 #55
+2026/05/07-13:43:10.801 20c4 Delete type=2 #57
+2026/05/07-13:43:10.801 20c4 Delete type=2 #60
+2026/05/07-13:43:10.801 20c4 Delete type=2 #63
+2026/05/07-13:44:22.374 3118 Level-0 table #66: started
+2026/05/07-13:44:22.391 3118 Level-0 table #66: 24555 bytes OK

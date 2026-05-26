@@ -1,0 +1,4 @@
+No encontré columna de imágenes.
+DELIMITER DETECTADO: ';'
+Headers:
+['sep=', '']

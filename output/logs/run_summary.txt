@@ -1,0 +1,4 @@
+INPUT: C:\Users\maria\Desktop\KumeScrapers\exports\products.csv
+OUTPUT: C:\Users\maria\Desktop\KumeScrapers\exports\products_BG.csv
+OK: 50
+SKIP: 0

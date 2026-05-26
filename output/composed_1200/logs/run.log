@@ -1,0 +1,158 @@
+[2025-12-27 18:57:04] ImageMagick OK
+[2025-12-27 18:57:04] Filas cargadas: 15
+[2025-12-27 18:57:04] [DL 1] https://www.ociostock.com/productos/imagenes/img_243306_49d87055f72d168a34196b251548a0d1_1.jpg
+[2025-12-27 18:57:05] [CUT 1] remove white bg (fuzz 12%)
+[2025-12-27 18:57:05] [CMP 1] bg=DISNEY
+[2025-12-27 18:57:07] [SFTP 1] upload -> kume_images/20251227/00001_disney_cc1dab5d4a_final.png
+[2025-12-27 18:57:28] [ERROR 1] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 18:57:29] [DL 2] https://www.ociostock.com/productos/imagenes/img_388048_08f66b7a7da2e031b598b4bdcf13139a_1.jpg
+[2025-12-27 18:57:29] [CUT 2] remove white bg (fuzz 12%)
+[2025-12-27 18:57:30] [CMP 2] bg=COMICS
+[2025-12-27 18:57:32] [SFTP 2] upload -> kume_images/20251227/00002_comics_3ef86064cf_final.png
+[2025-12-27 18:57:53] [ERROR 2] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 18:57:53] [DL 3] https://www.ociostock.com/productos/imagenes/img_405021_ae8caba368d967f3fb93f7f67b4b648d_1.jpg
+[2025-12-27 18:57:54] [CUT 3] remove white bg (fuzz 12%)
+[2025-12-27 18:57:54] [CMP 3] bg=COMICS
+[2025-12-27 18:57:56] [SFTP 3] upload -> kume_images/20251227/00003_comics_bb89aa675a_final.png
+[2025-12-27 18:58:17] [ERROR 3] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 18:58:17] [DL 4] https://www.ociostock.com/productos/imagenes/img_379015_84c843792ac7dab84005d54c3941b3f6_1.jpg
+[2025-12-27 18:58:18] [CUT 4] remove white bg (fuzz 12%)
+[2025-12-27 18:58:18] [CMP 4] bg=ANIME
+[2025-12-27 18:58:21] [SFTP 4] upload -> kume_images/20251227/00004_anime_a77f0e2a0d_final.png
+[2025-12-27 18:58:42] [ERROR 4] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 18:58:42] [DL 5] https://www.ociostock.com/productos/imagenes/img_365929_64349d9affd3c375761011d575039a3d_1.jpg
+[2025-12-27 18:58:43] [CUT 5] remove white bg (fuzz 12%)
+[2025-12-27 18:58:43] [CMP 5] bg=DISNEY
+[2025-12-27 18:58:45] [SFTP 5] upload -> kume_images/20251227/00005_disney_88b8e95f3e_final.png
+[2025-12-27 18:59:06] [ERROR 5] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 18:59:06] [DL 6] https://www.ociostock.com/productos/imagenes/img_365913_892cc8a13a198b4a6cfc5827289bfcd5_1.jpg
+[2025-12-27 18:59:07] [CUT 6] remove white bg (fuzz 12%)
+[2025-12-27 18:59:07] [CMP 6] bg=DISNEY
+[2025-12-27 18:59:09] [SFTP 6] upload -> kume_images/20251227/00006_disney_671891980a_final.png
+[2025-12-27 18:59:30] [ERROR 6] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 18:59:31] [DL 7] https://www.ociostock.com/productos/imagenes/img_363748_0fe5b50fcc3daa2d3aa460719c78d252_1.jpg
+[2025-12-27 18:59:31] [CUT 7] remove white bg (fuzz 12%)
+[2025-12-27 18:59:31] [CMP 7] bg=PELICULAS
+[2025-12-27 18:59:33] [SFTP 7] upload -> kume_images/20251227/00007_peliculas_95462eee55_final.png
+[2025-12-27 18:59:54] [ERROR 7] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 18:59:55] [DL 8] https://www.ociostock.com/productos/imagenes/img_386463_7ed182ba0ee10892b17b39f295d17c09_1.jpg
+[2025-12-27 18:59:55] [CUT 8] remove white bg (fuzz 12%)
+[2025-12-27 18:59:55] [CMP 8] bg=ANIME
+[2025-12-27 18:59:58] [SFTP 8] upload -> kume_images/20251227/00008_anime_faa574c481_final.png
+[2025-12-27 19:00:19] [ERROR 8] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:00:19] [DL 9] https://www.ociostock.com/productos/imagenes/img_388011_16199f5597c2494d1311cb23229b4ff6_1.jpg
+[2025-12-27 19:00:20] [CUT 9] remove white bg (fuzz 12%)
+[2025-12-27 19:00:20] [CMP 9] bg=COMICS
+[2025-12-27 19:00:22] [SFTP 9] upload -> kume_images/20251227/00009_comics_a4f5fa4f8e_final.png
+[2025-12-27 19:00:43] [ERROR 9] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:00:43] [DL 10] https://www.ociostock.com/productos/imagenes/img_388009_e4a99813991c9d296597857fb1bedefa_1.jpg
+[2025-12-27 19:00:44] [CUT 10] remove white bg (fuzz 12%)
+[2025-12-27 19:00:44] [CMP 10] bg=COMICS
+[2025-12-27 19:00:46] [SFTP 10] upload -> kume_images/20251227/00010_comics_aa9434bb5c_final.png
+[2025-12-27 19:01:07] [ERROR 10] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:01:07] [DL 11] https://www.ociostock.com/productos/imagenes/img_388006_f4d1c6092d2857d5ab09ef58ad415dbe_1.jpg
+[2025-12-27 19:01:08] [CUT 11] remove white bg (fuzz 12%)
+[2025-12-27 19:01:08] [CMP 11] bg=COMICS
+[2025-12-27 19:01:10] [SFTP 11] upload -> kume_images/20251227/00011_comics_8cec5ef349_final.png
+[2025-12-27 19:01:31] [ERROR 11] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:01:31] [DL 12] https://www.ociostock.com/productos/imagenes/img_389238_e1ef70e51548a23025701943e7e36416_1.jpg
+[2025-12-27 19:01:32] [CUT 12] remove white bg (fuzz 12%)
+[2025-12-27 19:01:33] [CMP 12] bg=COMICS
+[2025-12-27 19:01:36] [SFTP 12] upload -> kume_images/20251227/00012_comics_50bb4fde48_final.png
+[2025-12-27 19:01:57] [ERROR 12] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:01:57] [DL 13] https://www.ociostock.com/productos/imagenes/img_386504_88afaaa9a171876c26a3602a262c739d_1.jpg
+[2025-12-27 19:01:58] [CUT 13] remove white bg (fuzz 12%)
+[2025-12-27 19:01:58] [CMP 13] bg=COMICS
+[2025-12-27 19:02:00] [SFTP 13] upload -> kume_images/20251227/00013_comics_b880a08f5c_final.png
+[2025-12-27 19:02:21] [ERROR 13] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:02:21] [DL 14] https://www.ociostock.com/productos/imagenes/img_384469_4fd8c6052934bc0a011ae5eb396cc3bf_1.jpg
+[2025-12-27 19:02:22] [CUT 14] remove white bg (fuzz 12%)
+[2025-12-27 19:02:22] [CMP 14] bg=PELICULAS
+[2025-12-27 19:02:24] [SFTP 14] upload -> kume_images/20251227/00014_peliculas_7613f9cee5_final.png
+[2025-12-27 19:02:45] [ERROR 14] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:02:45] [DL 15] https://www.ociostock.com/productos/imagenes/img_358881_0fdf882d11128c897d35374e46f37535_1.jpg
+[2025-12-27 19:02:46] [CUT 15] remove white bg (fuzz 12%)
+[2025-12-27 19:02:46] [CMP 15] bg=SERIES
+[2025-12-27 19:02:48] [SFTP 15] upload -> kume_images/20251227/00015_series_424608d92b_final.png
+[2025-12-27 19:03:09] [ERROR 15] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:03:09] LISTO. CSV generado: C:\Users\maria\Desktop\KumeScrapers\exports\woo_master_final_images.csv
+[2025-12-27 19:03:09] FIN
+[2025-12-27 19:24:55] ImageMagick OK
+[2025-12-27 19:24:55] Filas cargadas: 15
+[2025-12-27 19:24:55] [DL 1] https://www.ociostock.com/productos/imagenes/img_243306_49d87055f72d168a34196b251548a0d1_1.jpg
+[2025-12-27 19:24:56] [CUT 1] remove white bg (fuzz 12%)
+[2025-12-27 19:24:56] [CMP 1] bg=DISNEY
+[2025-12-27 19:24:59] [SFTP 1] upload -> kume_images/20251227/00001_disney_cc1dab5d4a_final.png
+[2025-12-27 19:25:20] [ERROR 1] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:25:20] [DL 2] https://www.ociostock.com/productos/imagenes/img_388048_08f66b7a7da2e031b598b4bdcf13139a_1.jpg
+[2025-12-27 19:25:21] [CUT 2] remove white bg (fuzz 12%)
+[2025-12-27 19:25:21] [CMP 2] bg=COMICS
+[2025-12-27 19:25:23] [SFTP 2] upload -> kume_images/20251227/00002_comics_3ef86064cf_final.png
+[2025-12-27 19:25:44] [ERROR 2] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:25:44] [DL 3] https://www.ociostock.com/productos/imagenes/img_405021_ae8caba368d967f3fb93f7f67b4b648d_1.jpg
+[2025-12-27 19:25:45] [CUT 3] remove white bg (fuzz 12%)
+[2025-12-27 19:25:45] [CMP 3] bg=COMICS
+[2025-12-27 19:25:47] [SFTP 3] upload -> kume_images/20251227/00003_comics_bb89aa675a_final.png
+[2025-12-27 19:26:08] [ERROR 3] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:26:09] [DL 4] https://www.ociostock.com/productos/imagenes/img_379015_84c843792ac7dab84005d54c3941b3f6_1.jpg
+[2025-12-27 19:26:09] [CUT 4] remove white bg (fuzz 12%)
+[2025-12-27 19:26:10] [CMP 4] bg=ANIME
+[2025-12-27 19:26:12] [SFTP 4] upload -> kume_images/20251227/00004_anime_a77f0e2a0d_final.png
+[2025-12-27 19:26:33] [ERROR 4] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:26:34] [DL 5] https://www.ociostock.com/productos/imagenes/img_365929_64349d9affd3c375761011d575039a3d_1.jpg
+[2025-12-27 19:26:34] [CUT 5] remove white bg (fuzz 12%)
+[2025-12-27 19:26:35] [CMP 5] bg=DISNEY
+[2025-12-27 19:26:37] [SFTP 5] upload -> kume_images/20251227/00005_disney_88b8e95f3e_final.png
+[2025-12-27 19:26:58] [ERROR 5] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:26:58] [DL 6] https://www.ociostock.com/productos/imagenes/img_365913_892cc8a13a198b4a6cfc5827289bfcd5_1.jpg
+[2025-12-27 19:26:59] [CUT 6] remove white bg (fuzz 12%)
+[2025-12-27 19:26:59] [CMP 6] bg=DISNEY
+[2025-12-27 19:27:01] [SFTP 6] upload -> kume_images/20251227/00006_disney_671891980a_final.png
+[2025-12-27 19:27:22] [ERROR 6] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:27:22] [DL 7] https://www.ociostock.com/productos/imagenes/img_363748_0fe5b50fcc3daa2d3aa460719c78d252_1.jpg
+[2025-12-27 19:27:23] [CUT 7] remove white bg (fuzz 12%)
+[2025-12-27 19:27:23] [CMP 7] bg=PELICULAS
+[2025-12-27 19:27:25] [SFTP 7] upload -> kume_images/20251227/00007_peliculas_95462eee55_final.png
+[2025-12-27 19:27:46] [ERROR 7] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:27:47] [DL 8] https://www.ociostock.com/productos/imagenes/img_386463_7ed182ba0ee10892b17b39f295d17c09_1.jpg
+[2025-12-27 19:27:47] [CUT 8] remove white bg (fuzz 12%)
+[2025-12-27 19:27:47] [CMP 8] bg=ANIME
+[2025-12-27 19:27:50] [SFTP 8] upload -> kume_images/20251227/00008_anime_faa574c481_final.png
+[2025-12-27 19:28:11] [ERROR 8] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:28:11] [DL 9] https://www.ociostock.com/productos/imagenes/img_388011_16199f5597c2494d1311cb23229b4ff6_1.jpg
+[2025-12-27 19:28:12] [CUT 9] remove white bg (fuzz 12%)
+[2025-12-27 19:28:12] [CMP 9] bg=COMICS
+[2025-12-27 19:28:14] [SFTP 9] upload -> kume_images/20251227/00009_comics_a4f5fa4f8e_final.png
+[2025-12-27 19:28:35] [ERROR 9] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:28:36] [DL 10] https://www.ociostock.com/productos/imagenes/img_388009_e4a99813991c9d296597857fb1bedefa_1.jpg
+[2025-12-27 19:28:36] [CUT 10] remove white bg (fuzz 12%)
+[2025-12-27 19:28:37] [CMP 10] bg=COMICS
+[2025-12-27 19:28:38] [SFTP 10] upload -> kume_images/20251227/00010_comics_aa9434bb5c_final.png
+[2025-12-27 19:28:59] [ERROR 10] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:29:00] [DL 11] https://www.ociostock.com/productos/imagenes/img_388006_f4d1c6092d2857d5ab09ef58ad415dbe_1.jpg
+[2025-12-27 19:29:00] [CUT 11] remove white bg (fuzz 12%)
+[2025-12-27 19:29:00] [CMP 11] bg=COMICS
+[2025-12-27 19:29:03] [SFTP 11] upload -> kume_images/20251227/00011_comics_8cec5ef349_final.png
+[2025-12-27 19:29:24] [ERROR 11] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:29:24] [DL 12] https://www.ociostock.com/productos/imagenes/img_389238_e1ef70e51548a23025701943e7e36416_1.jpg
+[2025-12-27 19:29:24] [CUT 12] remove white bg (fuzz 12%)
+[2025-12-27 19:29:25] [CMP 12] bg=COMICS
+[2025-12-27 19:29:27] [SFTP 12] upload -> kume_images/20251227/00012_comics_50bb4fde48_final.png
+[2025-12-27 19:29:48] [ERROR 12] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:29:48] [DL 13] https://www.ociostock.com/productos/imagenes/img_386504_88afaaa9a171876c26a3602a262c739d_1.jpg
+[2025-12-27 19:29:49] [CUT 13] remove white bg (fuzz 12%)
+[2025-12-27 19:29:49] [CMP 13] bg=COMICS
+[2025-12-27 19:29:51] [SFTP 13] upload -> kume_images/20251227/00013_comics_b880a08f5c_final.png
+[2025-12-27 19:30:12] [ERROR 13] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:30:12] [DL 14] https://www.ociostock.com/productos/imagenes/img_384469_4fd8c6052934bc0a011ae5eb396cc3bf_1.jpg
+[2025-12-27 19:30:13] [CUT 14] remove white bg (fuzz 12%)
+[2025-12-27 19:30:13] [CMP 14] bg=PELICULAS
+[2025-12-27 19:30:15] [SFTP 14] upload -> kume_images/20251227/00014_peliculas_7613f9cee5_final.png
+[2025-12-27 19:30:36] [ERROR 14] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:30:36] [DL 15] https://www.ociostock.com/productos/imagenes/img_358881_0fdf882d11128c897d35374e46f37535_1.jpg
+[2025-12-27 19:30:37] [CUT 15] remove white bg (fuzz 12%)
+[2025-12-27 19:30:37] [CMP 15] bg=SERIES
+[2025-12-27 19:30:39] [SFTP 15] upload -> kume_images/20251227/00015_series_424608d92b_final.png
+[2025-12-27 19:31:00] [ERROR 15] Unable to connect to ftp.kume-newen.com: [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[2025-12-27 19:31:00] LISTO. CSV generado: C:\Users\maria\Desktop\KumeScrapers\exports\woo_master_final_images.csv
+[2025-12-27 19:31:00] FIN

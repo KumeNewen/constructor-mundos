@@ -1,0 +1,23 @@
+python run_pipeline.py
+
+# --- CONFIG ---
+WC_URL = "https://www.kume-newen.com/wp-json/wc/v3/products"
+WC_KEY = "ck_2276132c0015ae7c606ec2558024885be9169ea8"
+WC_SECRET = "cs_0e0852dab2f116075a8518eef9d9b7b5ec817835"
+
+WP_URL = "https://www.kume-newen.com/wp-json/wp/v2/pages"
+WP_USER = "Vicente"
+WP_PASS = "yBXg Wzw9 VvGD LckJ 1J86 Bu33"
+
+
+
+# DATOS WORDPRESS
+url = "https://kume-newen.com/wp-json/wp/v2/auto_blog"
+
+usuario = "Vicente"
+password = "QXz6 ZLYs 8beE lLxg Evbf o5TU"
+
+Open AI
+
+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
+

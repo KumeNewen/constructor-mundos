@@ -1,0 +1,2666 @@
+version: "1.0"
+updated_at: "YYYY-MM-DD"
+scope: "woocommerce_product_categories"
+
+defaults:
+  language: "es"
+  match_mode: "first_match_wins"
+  normalize:
+    lower: true
+    strip_accents: true
+    collapse_spaces: true
+    remove_punctuation: true
+
+fallback_category: "Sin categorizar"
+
+ANIME:
+  woocommerce_root: "Anime"
+
+  detection:
+    mode: "keyword_priority"
+    fields:
+      - product_name
+    normalization:
+      lowercase: true
+      remove_accents: true
+
+  franchises:
+    Naruto:
+      category_path:
+        - Anime
+        - Naruto
+      keywords:
+        - naruto
+        - uzumaki
+        - shippuden
+      priority: 100
+
+    "Dragon Ball":
+      category_path:
+        - Anime
+        - Dragon Ball
+      keywords:
+        - dragon ball
+        - dbz
+        - dbs
+        - goku
+        - vegeta
+        - piccolo
+        - freezer
+      priority: 100
+
+    "One Piece":
+      category_path:
+        - Anime
+        - One Piece
+      keywords:
+        - one piece
+        - luffy
+        - zoro
+        - nami
+        - sanji
+      priority: 100
+
+    "Attack on Titan":
+      category_path:
+        - Anime
+        - Ataque a los Titanes
+      keywords:
+        - ataque a los titanes
+        - shingeki
+        - eren
+        - jaeger
+        - mikasa
+      priority: 100
+
+    "My Hero Academia":
+      category_path:
+        - Anime
+        - My Hero Academia
+      keywords:
+        - my hero academia
+        - boku no hero
+        - deku
+        - midoriya
+        - bakugo
+      priority: 100
+
+    "Demon Slayer":
+      category_path:
+        - Anime
+        - Demon Slayer
+      keywords:
+        - demon slayer
+        - kimetsu
+        - tanjiro
+        - nezuko
+      priority: 100
+
+    "Jujutsu Kaisen":
+      category_path:
+        - Anime
+        - Jujutsu Kaisen
+      keywords:
+        - jujutsu
+        - jujutsu kaisen
+        - itadori
+        - gojo
+      priority: 100
+
+    "Chainsaw Man":
+      category_path:
+        - Anime
+        - Chainsaw Man
+      keywords:
+        - chainsaw man
+        - denji
+        - pochita
+      priority: 100
+
+    "Spy x Family":
+      category_path:
+        - Anime
+        - Spy x Family
+      keywords:
+        - spy x family
+        - anya
+        - forger
+      priority: 100
+
+    "Hunter x Hunter":
+      category_path:
+        - Anime
+        - Hunter x Hunter
+      keywords:
+        - hunter x hunter
+        - gon
+        - killua
+      priority: 100
+
+    "Bleach":
+      category_path:
+        - Anime
+        - Bleach
+      keywords:
+        - bleach
+        - ichigo
+        - kurosaki
+      priority: 100
+
+    "Pokemon":
+      category_path:
+        - Anime
+        - Pokémon
+      keywords:
+        - pokemon
+        - pikachu
+        - charizard
+        - squirtle
+        - bulbasaur
+      priority: 100
+
+    "Re Zero":
+      category_path:
+        - Anime
+        - Re: Zero
+      keywords:
+        - re zero
+        - rezero
+        - subaru
+        - emilia
+      priority: 100
+
+    "Dandadan":
+      category_path:
+        - Anime
+        - Dandadan
+      keywords:
+        - dandadan
+      priority: 100
+
+    "Boruto":
+      category_path:
+        - Anime
+        - Boruto
+      keywords:
+        - boruto
+      priority: 100
+
+  fallback:
+    category_path:
+      - Anime
+      - Otros Anime
+
+PELÍCULAS:
+  woocommerce_root: "Películas"
+
+  detection:
+    mode: "keyword_priority"
+    fields:
+      - product_name
+    normalization:
+      lowercase: true
+      remove_accents: true
+
+  franchises:
+    Harry_Potter:
+      category_path:
+        - Películas
+        - Harry Potter
+      keywords:
+        - harry potter
+        - hogwarts
+        - gryffindor
+        - slytherin
+        - hufflepuff
+        - ravenclaw
+
+    El_Senor_de_los_Anillos:
+      category_path:
+        - Películas
+        - El Señor de los Anillos
+      keywords:
+        - el señor de los anillos
+        - lord of the rings
+        - lotr
+        - middle earth
+        - tierra media
+
+    Star_Wars:
+      category_path:
+        - Películas
+        - Star Wars
+      keywords:
+        - star wars
+        - darth vader
+        - jedi
+        - sith
+        - skywalker
+
+    Jurassic_Park:
+      category_path:
+        - Películas
+        - Jurassic Park
+      keywords:
+        - jurassic park
+        - jurassic world
+        - dinosaur
+
+    Matrix:
+      category_path:
+        - Películas
+        - Matrix
+      keywords:
+        - matrix
+        - neo
+        - morpheus
+
+    Godzilla:
+      category_path:
+        - Películas
+        - Godzilla
+      keywords:
+        - godzilla
+        - kaiju
+
+    John_Wick:
+      category_path:
+        - Películas
+        - John Wick
+      keywords:
+        - john wick
+
+    Love_Actually:
+      category_path:
+        - Películas
+        - Love Actually
+      keywords:
+        - love actually
+
+    Casper:
+      category_path:
+        - Películas
+        - Casper
+      keywords:
+        - casper
+
+    Nosferatu:
+      category_path:
+        - Películas
+        - Nosferatu
+      keywords:
+        - nosferatu
+
+    Mortal_Kombat:
+      category_path:
+        - Películas
+        - Mortal Kombat
+      keywords:
+        - mortal kombat
+
+    Wicked:
+      category_path:
+        - Películas
+        - Wicked
+      keywords:
+        - wicked
+
+    Solo_en_Casa:
+      category_path:
+        - Películas
+        - Solo en Casa
+      keywords:
+        - solo en casa
+        - home alone
+
+    # ✅ AÑADIDOS (TERROR)
+    Terrifier:
+      category_path:
+        - Películas
+        - Terror
+      keywords:
+        - terrifier
+        - art the clown
+
+    Trick_r_Treat:
+      category_path:
+        - Películas
+        - Terror
+      keywords:
+        - trick r treat
+        - trick 'r treat
+        - trick r'treat
+        - sam
+
+    Saw:
+      category_path:
+        - Películas
+        - Terror
+      keywords:
+        - saw
+        - billy on bike
+        - jigsaw
+
+    Viernes_13:
+      category_path:
+        - Películas
+        - Terror
+      keywords:
+        - viernes 13
+        - friday the 13th
+        - jason
+
+SERIES:
+  woocommerce_root: "Series"
+
+  detection:
+    mode: "keyword_priority"
+    fields:
+      - product_name
+    normalization:
+      lowercase: true
+      remove_accents: true
+
+  franchises:
+    Stranger_Things:
+      category_path:
+        - Series
+        - Stranger Things
+      keywords:
+        - stranger things
+        - upside down
+        - eleven
+        - demogorgon
+
+    The_Walking_Dead:
+      category_path:
+        - Series
+        - The Walking Dead
+      keywords:
+        - the walking dead
+        - walking dead
+        - walkers
+        - rick grimes
+
+    The_Boys:
+      category_path:
+        - Series
+        - The Boys
+      keywords:
+        - the boys
+        - homelander
+
+    Game_of_Thrones:
+      category_path:
+        - Series
+        - Juego de Tronos
+      keywords:
+        - game of thrones
+        - juego de tronos
+        - got
+        - westeros
+        - targaryen
+        - stark
+
+    Breaking_Bad:
+      category_path:
+        - Series
+        - Breaking Bad
+      keywords:
+        - breaking bad
+        - heisenberg
+        - walter white
+
+    Friends:
+      category_path:
+        - Series
+        - Friends
+      keywords:
+        - friends
+        - central perk
+
+    The_Office:
+      category_path:
+        - Series
+        - The Office
+      keywords:
+        - the office
+        - dunder mifflin
+
+    Parks_and_Recreation:
+      category_path:
+        - Series
+        - Parks and Recreation
+      keywords:
+        - parks and recreation
+        - parks and rec
+        - leslie knope
+
+    # ✅ AÑADIDOS
+    Wednesday:
+      category_path:
+        - Series
+        - Wednesday
+      keywords:
+        - miercoles
+        - wednesday
+        - tyler galpin
+        - agnes demille
+
+    Invincible:
+      category_path:
+        - Series
+        - Invincible
+      keywords:
+        - invincible
+        - atom eve
+        - conquest
+
+DISNEY:
+  woocommerce_root: "Disney"
+
+  detection:
+    mode: "keyword_priority"
+    fields:
+      - product_name
+    normalization:
+      lowercase: true
+      remove_accents: true
+
+  franchises:
+    Mickey_Mouse:
+      category_path:
+        - Disney
+        - Mickey Mouse
+      keywords:
+        - mickey
+        - minnie
+        - mouse
+
+    Pixar:
+      category_path:
+        - Disney
+        - Pixar
+      keywords:
+        - pixar
+
+    Toy_Story:
+      category_path:
+        - Disney
+        - Toy Story
+      keywords:
+        - toy story
+        - woody
+        - buzz
+
+    The_Incredibles:
+      category_path:
+        - Disney
+        - Los Increíbles
+      keywords:
+        - los increibles
+        - incredibles
+        - elastigirl
+        - mr incredible
+        - dash
+        - violet
+
+    Frozen:
+      category_path:
+        - Disney
+        - Frozen
+      keywords:
+        - frozen
+        - elsa
+        - anna
+        - olaf
+
+    Beauty_and_the_Beast:
+      category_path:
+        - Disney
+        - La Bella y la Bestia
+      keywords:
+        - la bella y la bestia
+        - beauty and the beast
+        - belle
+        - beast
+
+    Lion_King:
+      category_path:
+        - Disney
+        - El Rey León
+      keywords:
+        - el rey leon
+        - lion king
+        - simba
+        - mufasa
+
+    Aladdin:
+      category_path:
+        - Disney
+        - Aladdin
+      keywords:
+        - aladdin
+        - jasmine
+        - genie
+
+    Cinderella:
+      category_path:
+        - Disney
+        - Cenicienta
+      keywords:
+        - cenicienta
+        - cinderella
+
+    Snow_White:
+      category_path:
+        - Disney
+        - Blancanieves
+      keywords:
+        - blancanieves
+        - snow white
+
+    Nightmare_Before_Christmas:
+      category_path:
+        - Disney
+        - Pesadilla antes de Navidad
+      keywords:
+        - pesadilla antes de navidad
+        - nightmare before christmas
+        - jack skellington
+
+    # ✅ AÑADIDOS
+    Vaiana:
+      category_path:
+        - Disney
+        - Vaiana
+      keywords:
+        - vaiana
+        - moana
+        - moana 3
+
+    Lilo_and_Stitch:
+      category_path:
+        - Disney
+        - Lilo & Stitch
+      keywords:
+        - lilo
+        - stitch
+        - lilo & stitch
+        - lilo and stitch
+
+    Tom_and_Jerry:
+      category_path:
+        - Disney
+        - Tom & Jerry
+      keywords:
+        - tom & jerry
+        - tom and jerry
+        - gokko
+
+MARVEL:
+  woocommerce_root: "Marvel"
+
+  detection:
+    mode: "keyword_priority"
+    fields:
+      - product_name
+    normalization:
+      lowercase: true
+      remove_accents: true
+
+  franchises:
+    Avengers:
+      category_path:
+        - Marvel
+        - Avengers
+      keywords:
+        - avengers
+        - vengadores
+        - endgame
+        - infinity war
+
+    Spider_Man:
+      category_path:
+        - Marvel
+        - Spider-Man
+      keywords:
+        - spider-man
+        - spiderman
+        - peter parker
+        - miles morales
+
+    Iron_Man:
+      category_path:
+        - Marvel
+        - Iron Man
+      keywords:
+        - iron man
+        - tony stark
+
+    Captain_America:
+      category_path:
+        - Marvel
+        - Capitán América
+      keywords:
+        - capitan america
+        - captain america
+        - steve rogers
+
+    Thor:
+      category_path:
+        - Marvel
+        - Thor
+      keywords:
+        - thor
+        - mjolnir
+        - asgard
+
+    Hulk:
+      category_path:
+        - Marvel
+        - Hulk
+      keywords:
+        - hulk
+        - bruce banner
+
+    Black_Panther:
+      category_path:
+        - Marvel
+        - Black Panther
+      keywords:
+        - black panther
+        - wakanda
+        - t'challa
+
+    Guardians_of_the_Galaxy:
+      category_path:
+        - Marvel
+        - Guardianes de la Galaxia
+      keywords:
+        - guardians of the galaxy
+        - guardianes de la galaxia
+        - groot
+        - rocket
+        - star-lord
+
+    Doctor_Strange:
+      category_path:
+        - Marvel
+        - Doctor Strange
+      keywords:
+        - doctor strange
+        - stephen strange
+
+    X_Men:
+      category_path:
+        - Marvel
+        - X-Men
+      keywords:
+        - x-men
+        - xmen
+        - wolverine
+        - magneto
+        - professor x
+
+    Deadpool:
+      category_path:
+        - Marvel
+        - Deadpool
+      keywords:
+        - deadpool
+        - wade wilson
+
+  fallback:
+    category_path:
+      - Marvel
+      - Otros Marvel
+
+DC:
+  woocommerce_root: "DC Comics"
+
+  detection:
+    mode: "keyword_priority"
+    fields:
+      - product_name
+    normalization:
+      lowercase: true
+      remove_accents: true
+
+  franchises:
+    Batman:
+      category_path:
+        - DC Comics
+        - Batman
+      keywords:
+        - batman
+        - bruce wayne
+        - gotham
+        - dark knight
+
+    Joker:
+      category_path:
+        - DC Comics
+        - Joker
+      keywords:
+        - joker
+        - joaquin phoenix
+
+    Superman:
+      category_path:
+        - DC Comics
+        - Superman
+      keywords:
+        - superman
+        - clark kent
+        - krypton
+
+    Wonder_Woman:
+      category_path:
+        - DC Comics
+        - Wonder Woman
+      keywords:
+        - wonder woman
+        - diana prince
+        - themyscira
+
+    Flash:
+      category_path:
+        - DC Comics
+        - Flash
+      keywords:
+        - flash
+        - barry allen
+
+    Aquaman:
+      category_path:
+        - DC Comics
+        - Aquaman
+      keywords:
+        - aquaman
+        - atlantis
+
+    Green_Lantern:
+      category_path:
+        - DC Comics
+        - Green Lantern
+      keywords:
+        - green lantern
+        - linterna verde
+        - hal jordan
+
+    Justice_League:
+      category_path:
+        - DC Comics
+        - Liga de la Justicia
+      keywords:
+        - justice league
+        - liga de la justicia
+
+    Harley_Quinn:
+      category_path:
+        - DC Comics
+        - Harley Quinn
+      keywords:
+        - harley quinn
+
+  fallback:
+    category_path:
+      - DC Comics
+      - Otros DC
+
+MUSICA:
+  woocommerce_root: "Música"
+
+  detection:
+    mode: "keyword_priority"
+    fields:
+      - product_name
+    normalization:
+      lowercase: true
+      remove_accents: true
+
+  franchises:
+    Freddie_Mercury:
+      category_path:
+        - Música
+        - Freddie Mercury
+      keywords:
+        - freddie mercury
+        - queen
+        - bohemian rhapsody
+
+    Metallica:
+      category_path:
+        - Música
+        - Metallica
+      keywords:
+        - metallica
+        - james hetfield
+        - lars ulrich
+
+    Iron_Maiden:
+      category_path:
+        - Música
+        - Iron Maiden
+      keywords:
+        - iron maiden
+        - eddie
+
+    AC_DC:
+      category_path:
+        - Música
+        - AC/DC
+      keywords:
+        - ac/dc
+        - acdc
+        - angus young
+
+    Nirvana:
+      category_path:
+        - Música
+        - Nirvana
+      keywords:
+        - nirvana
+        - kurt cobain
+
+    The_Beatles:
+      category_path:
+        - Música
+        - The Beatles
+      keywords:
+        - the beatles
+        - beatles
+        - lennon
+        - mccartney
+
+    Rolling_Stones:
+      category_path:
+        - Música
+        - The Rolling Stones
+      keywords:
+        - rolling stones
+        - mick jagger
+
+    BTS:
+      category_path:
+        - Música
+        - BTS
+      keywords:
+        - bts
+        - bangtan
+
+    Michael_Jackson:
+      category_path:
+        - Música
+        - Michael Jackson
+      keywords:
+        - michael jackson
+        - mj
+        - thriller
+
+    Elvis_Presley:
+      category_path:
+        - Música
+        - Elvis Presley
+      keywords:
+        - elvis
+        - elvis presley
+
+  fallback:
+    category_path:
+      - Música
+      - Otros Música
+
+DEPORTE:
+  woocommerce_root: "Deportes"
+
+  detection:
+    mode: "keyword_priority"
+    fields:
+      - product_name
+    normalization:
+      lowercase: true
+      remove_accents: true
+
+  franchises:
+    NBA:
+      category_path:
+        - Deportes
+        - NBA
+      keywords:
+        - nba
+        - basketball
+        - lakers
+        - bulls
+        - celtics
+        - warriors
+        - lebron
+        - jordan
+        - kobe
+
+    NFL:
+      category_path:
+        - Deportes
+        - NFL
+      keywords:
+        - nfl
+        - football
+        - super bowl
+
+    Futbol:
+      category_path:
+        - Deportes
+        - Fútbol
+      keywords:
+        - futbol
+        - fútbol
+        - soccer
+        - fc
+        - real madrid
+        - barcelona
+        - psg
+        - manchester
+
+    WWE:
+      category_path:
+        - Deportes
+        - WWE
+      keywords:
+        - wwe
+        - wrestling
+        - smackdown
+        - raw
+
+    Formula_1:
+      category_path:
+        - Deportes
+        - Fórmula 1
+      keywords:
+        - formula 1
+        - f1
+        - formula one
+
+    Boxeo:
+      category_path:
+        - Deportes
+        - Boxeo
+      keywords:
+        - boxeo
+        - boxing
+        - muhammad ali
+        - mike tyson
+
+  fallback:
+    category_path:
+      - Deportes
+      - Otros Deportes
+
+VIDEOJUEGOS:
+  woocommerce_root: "Videojuegos"
+
+  detection:
+    mode: "keyword_priority"
+    fields:
+      - product_name
+    normalization:
+      lowercase: true
+      remove_accents: true
+
+  franchises:
+    Super_Mario:
+      category_path:
+        - Videojuegos
+        - Super Mario
+      keywords:
+        - super mario
+        - mario bros
+        - luigi
+        - bowser
+        - peach
+
+    Zelda:
+      category_path:
+        - Videojuegos
+        - The Legend of Zelda
+      keywords:
+        - zelda
+        - link
+        - hyrule
+
+    Pokemon:
+      category_path:
+        - Videojuegos
+        - Pokémon
+      keywords:
+        - pokemon
+        - pokémon
+        - pikachu
+        - charizard
+
+    Sonic:
+      category_path:
+        - Videojuegos
+        - Sonic
+      keywords:
+        - sonic
+        - hedgehog
+        - tails
+        - knuckles
+
+    Fortnite:
+      category_path:
+        - Videojuegos
+        - Fortnite
+      keywords:
+        - fortnite
+
+    League_of_Legends:
+      category_path:
+        - Videojuegos
+        - League of Legends
+      keywords:
+        - league of legends
+        - lol
+        - arcane
+
+    Minecraft:
+      category_path:
+        - Videojuegos
+        - Minecraft
+      keywords:
+        - minecraft
+
+    God_of_War:
+      category_path:
+        - Videojuegos
+        - God of War
+      keywords:
+        - god of war
+        - kratos
+
+    Assassin_Creed:
+      category_path:
+        - Videojuegos
+        - Assassin's Creed
+      keywords:
+        - assassin
+        - assassins creed
+        - ac creed
+
+    Tomb_Raider:
+      category_path:
+        - Videojuegos
+        - Tomb Raider
+      keywords:
+        - tomb raider
+        - lara croft
+
+    # ✅ AÑADIDOS
+    Bioshock:
+      category_path:
+        - Videojuegos
+        - Bioshock
+      keywords:
+        - bioshock
+        - bouncer big daddy
+        - sander cohen
+        - little sister
+
+    Five_Nights_at_Freddys:
+      category_path:
+        - Videojuegos
+        - Five Nights at Freddy's
+      keywords:
+        - five nights at freddys
+        - five nights at freddy's
+        - fnaf
+        - burntrap
+        - the mimic
+        - costumed mimic
+
+    MLB:
+      category_path:
+        - Deportes
+        - Béisbol
+      keywords:
+        - mlb
+        - detroit tigers
+        - chicago cubs
+        - baseball
+
+    Borderlands:
+      category_path:
+        - Videojuegos
+        - Borderlands
+      keywords:
+        - borderlands
+        - harlowe
+        - amon
+        - vez
+
+    Zootropolis:
+      category_path:
+        - Películas
+        - Disney
+        - Zootrópolis
+      keywords:
+        - zootropolis
+        - zootopia
+        - winddance
+
+    An_American_Tail:
+      category_path:
+        - Películas
+        - Animación
+      keywords:
+        - an american tail
+        - fievel
+        - mousekewitz
+
+    House_of_1000_Corpses:
+      category_path:
+        - Películas
+        - Terror
+      keywords:
+        - house of 1000 corpses
+        - captain spaulding
+
+    Return_of_the_Living_Dead:
+      category_path:
+        - Películas
+        - Terror
+      keywords:
+        - return of the living dead
+        - zombie trash
+        - zombie suicide
+
+    Tokyo_Revengers:
+      category_path:
+        - Anime
+        - Tokyo Revengers
+      keywords:
+        - tokyo revengers
+        - mikey
+        - manjiro sano
+      priority: 100
+
+    Hells_Paradise:
+      category_path:
+        - Anime
+        - Hell's Paradise
+      keywords:
+        - hells paradise
+        - jigokuraku
+        - gabimaru
+        - sagiri
+        - yuzuha
+        - chobe
+      priority: 100
+
+    Sakamoto_Days:
+      category_path:
+        - Anime
+        - Sakamoto Days
+      keywords:
+        - sakamoto days
+        - taro sakamoto
+      priority: 100
+
+  fallback:
+    category_path:
+      - Videojuegos
+      - Otros Videojuegos
+
+EDICIONES_LIMITADAS:
+  woocommerce_root: "Ediciones Limitadas"
+
+  detection:
+    mode: "overlay"
+    fields:
+      - product_name
+    normalization:
+      lowercase: true
+      remove_accents: true
+
+  rules:
+    Chase:
+      add_category_path:
+        - Ediciones Limitadas
+      keywords:
+        - chase
+
+    Exclusive:
+      add_category_path:
+        - Ediciones Limitadas
+      keywords:
+        - exclusive
+        - exclusivo
+
+    Limited_Edition:
+      add_category_path:
+        - Ediciones Limitadas
+      keywords:
+        - limited edition
+        - edicion limitada
+
+    Glow:
+      add_category_path:
+        - Ediciones Limitadas
+      keywords:
+        - glow
+        - glow in the dark
+
+    Metallic:
+      add_category_path:
+        - Ediciones Limitadas
+      keywords:
+        - metallic
+
+    Deluxe:
+      add_category_path:
+        - Ediciones Limitadas
+      keywords:
+        - deluxe
+
+    Battle_Record:
+      add_category_path:
+        - Battle Record
+      keywords:
+        - battle record
+        - battle record collection
+
+    Grandista:
+      add_category_path:
+        - Grandista
+      keywords:
+        - grandista
+
+    King_of_Artist:
+      add_category_path:
+        - King of Artist
+      keywords:
+        - king of artist
+
+    Maximatic:
+      add_category_path:
+        - Maximatic
+      keywords:
+        - maximatic
+
+    Vibration_Stars:
+      add_category_path:
+        - Vibration Stars
+      keywords:
+        - vibration stars
+        - vibration star
+
+    Solid_Edge_Works:
+      add_category_path:
+        - Solid Edge Works
+      keywords:
+        - solid edge works
+        - solid edge work
+
+    Match_Makers:
+      add_category_path:
+        - Match Makers
+      keywords:
+        - match makers
+
+    Blood_of_Saiyans:
+      add_category_path:
+        - Blood of Saiyans
+      keywords:
+        - blood of saiyans
+
+    History_Box:
+      add_category_path:
+        - History Box
+      keywords:
+        - history box
+
+    DXF:
+      add_category_path:
+        - DXF
+      keywords:
+        - dxf
+
+    World_Collectable:
+      add_category_path:
+        - World Collectable
+      keywords:
+        - world collectable
+        - wcf
+
+    Fluffy_Puffy:
+      add_category_path:
+        - Fluffy Puffy
+      keywords:
+        - fluffy puffy
+
+    Sofvimates:
+      add_category_path:
+        - Sofvimates
+      keywords:
+        - sofvimates
+        - sofvimate
+
+    Relax_Time:
+      add_category_path:
+        - Relax Time
+      keywords:
+        - relax time
+
+    Glitter_Glamorous:
+      add_category_path:
+        - Glitter & Glamorous
+      keywords:
+        - glitter & glamorous
+        - glitter and glamorous
+
+    Q_Posket:
+      add_category_path:
+        - Q Posket
+      keywords:
+        - q posket
+        - qposket
+
+    Clearise:
+      add_category_path:
+        - Clearise
+      keywords:
+        - clearise
+
+    GX_Materia:
+      add_category_path:
+        - GX Materia
+      keywords:
+        - gx materia
+        - g×materia
+
+    Panel_Spectacle:
+      add_category_path:
+        - Panel Spectacle
+      keywords:
+        - panel spectacle
+
+    Senkozekkei:
+      add_category_path:
+        - Senkozekkei
+      keywords:
+        - senkozekkei
+
+    The_Shukko:
+      add_category_path:
+        - The Shukko
+      keywords:
+        - the shukko
+
+    Dioramatic:
+      add_category_path:
+        - Dioramatic
+      keywords:
+        - dioramatic
+
+    Memorable_Saga:
+      add_category_path:
+        - Memorable Saga
+      keywords:
+        - memorable saga
+
+    Effectreme:
+      add_category_path:
+        - Effectreme
+      keywords:
+        - effectreme
+
+    Otherworlder:
+      add_category_path:
+        - Otherworlder
+      keywords:
+        - otherworlder
+
+    Banpresto_Chronicle:
+      add_category_path:
+        - Banpresto Chronicle
+      keywords:
+        - banpresto chronicle
+        - banpresto cronicle
+
+    Amazing_Heroes:
+      add_category_path:
+        - The Amazing Heroes
+      keywords:
+        - the amazing heroes
+        - amazing heroes
+
+    Age_of_Heroes:
+      add_category_path:
+        - Age of Heroes
+      keywords:
+        - age of heroes
+
+    Break_Time:
+      add_category_path:
+        - Break Time
+      keywords:
+        - break time
+
+    Enshrined_Monsters:
+      add_category_path:
+        - Enshrined Monsters
+      keywords:
+        - enshrined monsters
+
+    Masterlise:
+      add_category_path:
+        - Masterlise
+      keywords:
+        - masterlise
+
+    Snap_Collection:
+      add_category_path:
+        - Snap Collection
+      keywords:
+        - snap collection
+
+    Dragon_History:
+      add_category_path:
+        - Dragon History
+      keywords:
+        - dragon history
+
+    POP_Moment:
+      add_category_path:
+        - Funko POP
+        - POP Moment
+      keywords:
+        - pop moment
+
+    POP_Town:
+      add_category_path:
+        - Funko POP
+        - POP Town
+      keywords:
+        - pop town
+
+    POP_Albums:
+      add_category_path:
+        - Funko POP
+        - POP Albums
+      keywords:
+        - pop albums
+
+    POP_Cover:
+      add_category_path:
+        - Funko POP
+        - POP Cover
+      keywords:
+        - pop cover
+        - comic cover
+
+    POP_Rocks:
+      add_category_path:
+        - Funko POP
+        - POP Rocks
+      keywords:
+        - pop rocks
+
+    POP_Pets:
+      add_category_path:
+        - Funko POP
+        - POP Pets
+      keywords:
+        - pop pets
+
+    POP_Premium:
+      add_category_path:
+        - Funko POP
+        - POP Premium
+      keywords:
+        - pop premium
+
+    POP_Plus:
+      add_category_path:
+        - Funko POP
+        - POP Plus
+      keywords:
+        - pop plus
+
+    POP_Deluxe:
+      add_category_path:
+        - Funko POP
+        - POP Deluxe
+      keywords:
+        - pop deluxe
+
+    POP_Jumbo:
+      add_category_path:
+        - Funko POP
+        - POP Jumbo
+      keywords:
+        - pop jumbo
+
+    POP_Super:
+      add_category_path:
+        - Funko POP
+        - POP Super
+      keywords:
+        - pop super
+
+    POP_Animation:
+      add_category_path:
+        - Funko POP
+        - Animación
+      keywords:
+        - one piece
+        - naruto
+        - demon slayer
+        - dragon ball
+        - jujutsu kaisen
+        - stranger things
+        - scooby doo
+        - hello kitty
+        - sanrio
+        - chainsaw man
+
+    POP_Movies:
+      add_category_path:
+        - Funko POP
+        - Cine
+      keywords:
+        - beetlejuice
+        - mad max
+        - robocop
+        - el exorcista
+        - it
+        - silent hill
+        - alien
+        - tomb raider
+
+    POP_TV:
+      add_category_path:
+        - Funko POP
+        - Series
+      keywords:
+        - stranger things
+        - bridgerton
+        - game of thrones
+        - la casa del dragon
+        - ted lasso
+
+    POP_Games:
+      add_category_path:
+        - Funko POP
+        - Videojuegos
+      keywords:
+        - metal gear solid
+        - diablo
+        - dungeon master
+        - dragones y mazmorras
+        - bioshock
+        - five nights at freddys
+
+    POP_Sports:
+      add_category_path:
+        - Funko POP
+        - Deportes
+      keywords:
+        - fc barcelona
+        - liverpool
+        - nba
+        - oracle red bull
+
+    POP_Disney:
+      add_category_path:
+        - Funko POP
+        - Disney
+      keywords:
+        - disney
+        - princesas
+        - lilo & stitch
+        - vaiana
+        - la sirenita
+
+    POP_Marvel:
+      add_category_path:
+        - Funko POP
+        - Marvel
+      keywords:
+        - marvel
+
+    POP_Star_Wars:
+      add_category_path:
+        - Funko POP
+        - Star Wars
+      keywords:
+        - star wars
+
+    Barbie:
+      add_category_path:
+        - Muñecas
+      keywords:
+        - barbie
+
+    Monster_High:
+      add_category_path:
+        - Muñecas
+      keywords:
+        - monster high
+
+    Frozen:
+      add_category_path:
+        - Disney
+      keywords:
+        - frozen
+        - elsa
+        - anna
+
+    Princesas_Disney:
+      add_category_path:
+        - Disney
+      keywords:
+        - princesas disney
+        - cenicienta
+        - rapunzel
+        - jasmine
+        - bella
+        - ariel
+        - vaiana
+        - moana
+
+    Polly_Pocket:
+      add_category_path:
+        - Muñecas
+      keywords:
+        - polly pocket
+
+    Hot_Wheels:
+      add_category_path:
+        - Vehículos
+      keywords:
+        - hot wheels
+
+    Monster_Trucks:
+      add_category_path:
+        - Vehículos
+      keywords:
+        - monster trucks
+
+    Cars_Disney_Pixar:
+      add_category_path:
+        - Vehículos
+      keywords:
+        - cars disney
+        - rayo mcqueen
+        - piston cup
+
+    Jurassic_World:
+      add_category_path:
+        - Películas
+      keywords:
+        - jurassic world
+        - dinosaurio
+
+    Minecraft:
+      add_category_path:
+        - Figuras
+      keywords:
+        - minecraft
+
+    Masters_of_the_Universe:
+      add_category_path:
+        - Figuras
+      keywords:
+        - masters of the universe
+        - he-man
+        - skeletor
+
+    UNO:
+      add_category_path:
+        - Juegos de Mesa
+      keywords:
+        - uno
+
+    Scrabble:
+      add_category_path:
+        - Juegos de Mesa
+      keywords:
+        - scrabble
+
+    Pictionary:
+      add_category_path:
+        - Juegos de Mesa
+      keywords:
+        - pictionary
+
+    Blokus:
+      add_category_path:
+        - Juegos de Mesa
+      keywords:
+        - blokus
+
+    Detroit_Tigers:
+      add_category_path:
+        - Detroit Tigers
+      keywords:
+        - detroit tigers
+
+    Chicago_Cubs:
+      add_category_path:
+        - Chicago Cubs
+      keywords:
+        - chicago cubs
+
+    Hells_Paradise:
+      add_category_path:
+        - Hells Paradise
+      keywords:
+        - hells paradise
+
+    The_Fox_and_the_Hound:
+      add_category_path:
+        - The Fox & the Hound
+      keywords:
+        - fox and the hound
+        - tod and copper
+
+    King_of_the_Hill:
+      add_category_path:
+        - King of the Hill
+      keywords:
+        - king of the hill
+
+    Hololive:
+      add_category_path:
+        - Hololive
+      keywords:
+        - hololive
+
+    Turok:
+      add_category_path:
+        - Turok
+      keywords:
+        - turok
+
+    Looney_Tunes:
+      add_category_path:
+        - Looney Tunes
+      keywords:
+        - looney tunes
+
+    Star_Trek:
+      add_category_path:
+        - Star Trek
+      keywords:
+        - star trek
+
+    Australian_Animals:
+      add_category_path:
+        - Australian Animals
+      keywords:
+        - australian animals
+
+    Zodiac:
+      add_category_path:
+        - Zodiac
+      keywords:
+        - zodiac
+        - aries
+        - taurus
+        - gemini
+        - cancer
+        - leo
+        - virgo
+        - libra
+        - pisces
+
+    Skibidi_Toilet:
+      add_category_path:
+        - Skibidi Toilet
+      keywords:
+        - skibidi toilet
+
+    Bioshock:
+      add_category_path:
+        - Videojuegos
+      keywords:
+        - bioshock
+
+    Terrifier:
+      add_category_path:
+        - Terrifier
+      keywords:
+        - terrifier
+
+    Tomb_Raider:
+      add_category_path:
+        - Videojuegos
+      keywords:
+        - tomb raider
+
+    Rambo:
+      add_category_path:
+        - Películas
+      keywords:
+        - rambo
+
+    Silent_Hill:
+      add_category_path:
+        - Silent Hill
+      keywords:
+        - silent hill
+
+    Solo_Leveling:
+      add_category_path:
+        - Solo Leveling
+      keywords:
+        - solo leveling
+
+    Afro_Samurai:
+      add_category_path:
+        - Afro Samurai
+      keywords:
+        - afro samurai
+
+    The_Fast_and_the_Furious:
+      add_category_path:
+        - Películas
+      keywords:
+        - fast and the furious
+
+    Magic_The_Gathering:
+      add_category_path:
+        - Magic The Gathering
+      keywords:
+        - magic the gathering
+
+    Dragones_y_Mazmorras:
+      add_category_path:
+        - Dragones y Mazmorras
+      keywords:
+        - dragones y mazmorras
+        - dungeons & dragons
+
+    Mashle:
+      add_category_path:
+        - Mashle
+      keywords:
+        - mashle
+
+    Friends:
+      add_category_path:
+        - Series
+      keywords:
+        - friends
+
+    Muppet_Babies:
+      add_category_path:
+        - Muppet Babies
+      keywords:
+        - muppet babies
+
+    Kaiju_No_8:
+      add_category_path:
+        - Kaiju No.8
+      keywords:
+        - kaiju no 8
+
+    Sabrina_Carpenter:
+      add_category_path:
+        - Música
+      keywords:
+        - sabrina carpenter
+
+    Supernatural:
+      add_category_path:
+        - Supernatural
+      keywords:
+        - supernatural
+
+    Delicious_in_Dungeon:
+      add_category_path:
+        - Delicious in Dungeon
+      keywords:
+        - delicious in dungeon
+
+    La_Maldicion_de_Hill_House:
+      add_category_path:
+        - La Maldición de Hill House
+      keywords:
+        - hill house
+
+    Orgullo_y_Prejuicio:
+      add_category_path:
+        - Orgullo y Prejuicio
+      keywords:
+        - orgullo y prejuicio
+
+    Los_Simpsons:
+      add_category_path:
+        - Series
+      keywords:
+        - los simpsons
+        - simpsons
+
+    Princesas_Disney:
+      add_category_path:
+        - Disney
+      keywords:
+        - princesas disney
+
+    Frozen:
+      add_category_path:
+        - Disney
+      keywords:
+        - frozen
+        - elsa
+        - anna
+
+    Vaiana_Moana:
+      add_category_path:
+        - Disney
+      keywords:
+        - vaiana
+        - moana
+
+    Rapunzel:
+      add_category_path:
+        - Disney
+      keywords:
+        - rapunzel
+        - enredados
+
+    La_Sirenita:
+      add_category_path:
+        - Disney
+      keywords:
+        - la sirenita
+        - ariel
+
+    Super_Mario:
+      add_category_path:
+        - Super Mario
+      keywords:
+        - super mario
+        - mario bros
+
+    Mario_Kart:
+      add_category_path:
+        - Mario Kart
+      keywords:
+        - mario kart
+
+    Animal_Crossing:
+      add_category_path:
+        - Animal Crossing
+      keywords:
+        - animal crossing
+
+    Minecraft:
+      add_category_path:
+        - Minecraft
+      keywords:
+        - minecraft
+
+    Encanto:
+      add_category_path:
+        - Disney
+      keywords:
+        - encanto
+
+    Wish:
+      add_category_path:
+        - Disney
+      keywords:
+        - wish disney
+
+    Zelda:
+      add_category_path:
+        - Zelda
+      keywords:
+        - zelda
+        - link
+
+    Paw_Patrol:
+      add_category_path:
+        - Patrulla Canina
+      keywords:
+        - paw patrol
+        - patrulla canina
+
+    Peppa_Pig:
+      add_category_path:
+        - Peppa Pig
+      keywords:
+        - peppa pig
+
+    Winx:
+      add_category_path:
+        - Winx
+      keywords:
+        - winx
+
+    Gabby_Dollhouse:
+      add_category_path:
+        - La Casa de Muñecas de Gabby
+      keywords:
+        - la casa de muñecas de gabby
+        - gabby
+
+    Cars:
+      add_category_path:
+        - Disney
+      keywords:
+        - cars disney pixar
+        - cars 3
+
+    Dinosaurios:
+      add_category_path:
+        - Dinosaurios
+      keywords:
+        - dinosaurios
+
+    Escape_Room:
+      add_category_path:
+        - Escape Room
+      keywords:
+        - escape game
+        - escape room
+
+    Bluey:
+      add_category_path:
+        - Bluey
+      keywords:
+        - bluey
+
+    Corto_Maltese:
+      add_category_path:
+        - Corto Maltese
+      keywords:
+        - corto maltese
+
+    Juego_del_Calamar:
+      add_category_path:
+        - El Juego del Calamar
+      keywords:
+        - juego del calamar
+
+    La_Casa_del_Dragon:
+      add_category_path:
+        - Series
+      keywords:
+        - la casa del dragon
+
+    Monster_High:
+      add_category_path:
+        - Monster High
+      keywords:
+        - monster high
+
+    Magic_The_Gathering:
+      add_category_path:
+        - Magic The Gathering
+      keywords:
+        - magic the gathering
+
+    Jurassic_World:
+      add_category_path:
+        - Películas
+      keywords:
+        - jurassic world
+
+    Snoopy_Peanuts:
+      add_category_path:
+        - Peanuts
+      keywords:
+        - snoopy
+        - peanuts
+
+    Cyberpunk_Edgerunners:
+      add_category_path:
+        - Cyberpunk Edgerunners
+      keywords:
+        - cyberpunk edgerunners
+
+    Street_Fighter:
+      add_category_path:
+        - Videojuegos
+      keywords:
+        - street fighter
+
+    Godzilla:
+      add_category_path:
+        - Godzilla
+      keywords:
+        - godzilla
+
+    Godzilla_X_Kong:
+      add_category_path:
+        - Películas
+      keywords:
+        - godzilla x kong
+
+    Minecraft:
+      add_category_path:
+        - Videojuegos
+      keywords:
+        - minecraft
+
+    Stranger_Things:
+      add_category_path:
+        - Series
+      keywords:
+        - stranger things
+
+    Rick_and_Morty:
+      add_category_path:
+        - Series
+      keywords:
+        - rick and morty
+
+    Beetlejuice:
+      add_category_path:
+        - Películas
+      keywords:
+        - beetlejuice
+
+    Shrek:
+      add_category_path:
+        - Películas
+      keywords:
+        - shrek
+
+    Minions:
+      add_category_path:
+        - Películas
+      keywords:
+        - minions
+
+    Sonic:
+      add_category_path:
+        - Videojuegos
+      keywords:
+        - sonic the hedgehog
+
+    Gremlins:
+      add_category_path:
+        - Películas
+      keywords:
+        - gremlins
+
+    Bob_Esponja:
+      add_category_path:
+        - Series
+      keywords:
+        - bob esponja
+        - spongebob
+
+    Pesadilla_Antes_de_Navidad:
+      add_category_path:
+        - Películas
+      keywords:
+        - pesadilla antes de navidad
+
+    Regreso_al_Futuro:
+      add_category_path:
+        - Películas
+      keywords:
+        - regreso al futuro
+        - delorean
+        - time machine
+
+    Fast_and_Furious:
+      add_category_path:
+        - Películas
+      keywords:
+        - fast & furious
+
+    Scooby_Doo:
+      add_category_path:
+        - Series
+      keywords:
+        - scooby-doo
+
+    Harry_Potter:
+      add_category_path:
+        - Películas
+      keywords:
+        - harry potter
+
+    Dragon_Ball:
+      add_category_path:
+        - Anime
+      keywords:
+        - dragon ball
+
+    Demon_Slayer:
+      add_category_path:
+        - Anime
+      keywords:
+        - demon slayer
+        - kimetsu no yaiba
+
+    Jujutsu_Kaisen:
+      add_category_path:
+        - Anime
+      keywords:
+        - jujutsu kaisen
+
+    Tokyo_Revengers:
+      add_category_path:
+        - Tokyo Revengers
+      keywords:
+        - tokyo revengers
+
+    Marvel:
+      add_category_path:
+        - Marvel
+      keywords:
+        - marvel
+
+    DC_Comics:
+      add_category_path:
+        - DC Comics
+      keywords:
+        - dc comics
+
+    Star_Wars:
+      add_category_path:
+        - Películas
+      keywords:
+        - star wars
+
+    El_Senor_de_los_Anillos:
+      add_category_path:
+        - Películas
+      keywords:
+        - el señor de los anillos
+
+    Universal_Monsters:
+      add_category_path:
+        - Universal Monsters
+      keywords:
+        - universal monsters
+
+    Tortugas_Ninja:
+      add_category_path:
+        - Series
+      keywords:
+        - tortugas ninja
+        - teenage mutant ninja turtles
+
+    One_Piece:
+      add_category_path:
+        - Anime
+      keywords:
+        - one piece
+
+    Gundam:
+      add_category_path:
+        - Gundam
+      keywords:
+        - gundam
+
+    Mazinger:
+      add_category_path:
+        - Mazinger
+      keywords:
+        - mazinger
+
+    Evangelion:
+      add_category_path:
+        - Anime
+      keywords:
+        - evangelion
+
+    Spy_x_Family:
+      add_category_path:
+        - Anime
+      keywords:
+        - spy x family
+
+    Monster_Hunter:
+      add_category_path:
+        - Anime
+      keywords:
+        - monster hunter
+
+    Hololive:
+      add_category_path:
+        - Hololive
+      keywords:
+        - hololive
+
+    Hatsune_Miku:
+      add_category_path:
+        - Hatsune Miku
+      keywords:
+        - hatsune miku
+        - snow miku
+
+    Kirby:
+      add_category_path:
+        - Kirby
+      keywords:
+        - kirby
+
+    Borderlands_4:
+      add_category_path:
+        - Borderlands 4
+      keywords:
+        - borderlands 4
+        - borderlands
+
+    Sakamoto_Days:
+      add_category_path:
+        - Sakamoto Days
+      keywords:
+        - sakamoto days
+        - taro sakamoto
+        - nagumo
+
+    One_Piece:
+      add_category_path:
+        - One Piece
+      keywords:
+        - one piece
+        - vegapunk
+
+    Jujutsu_Kaisen:
+      add_category_path:
+        - Jujutsu Kaisen
+      keywords:
+        - jujutsu kaisen
+        - aoi todo
+        - satoru gojo
+        - shibuya incident
+
+    Formula_1:
+      add_category_path:
+        - Formula 1
+      keywords:
+        - formula 1
+        - kimi antonelli
+
+    Hunter_x_Hunter:
+      add_category_path:
+        - Hunter x Hunter
+      keywords:
+        - hunter x hunter
+        - killua zoldyck
+        - leorio
+
+    Hello_Kitty:
+      add_category_path:
+        - Hello Kitty
+      keywords:
+        - hello kitty
+
+    101_Dalmatas:
+      add_category_path:
+        - 101 Dalmatas
+      keywords:
+        - 101 dalmatas
+        - disney 101 dalmatas
+
+    Dandadan:
+      add_category_path:
+        - Dandadan
+      keywords:
+        - dandadan
+        - seiko ayase
+        - turbo granny
+
+    Harry_Potter:
+      add_category_path:
+        - Harry Potter
+      keywords:
+        - harry potter
+        - severus snape
+        - aberforth dumbledore
+        - ariana dumbledore
+        - griphook
+        - helena ravenclaw
+        - neville longbottom
+        - rubeus hagrid
+        - ron on broom
+        - yule ball
+
+    The_Last_of_Us:
+      add_category_path:
+        - The Last of Us
+      keywords:
+        - the last of us
+        - clicker
+        - ellie
+        - joel miller
+        - tommy miller
+
+    Teenage_Mutant_Ninja_Turtles:
+      add_category_path:
+        - Teenage Mutant Ninja Turtles
+      keywords:
+        - tortugas ninja
+        - teenage mutant ninja turtles
+        - leonardo
+        - splinter
+        - michelangelo
+        - raphael
+        - donatello
+        - karai
+        - foot bot
+        - the last ronin
+        - usagi yojimbo
+        - synja patrol
+
+    Wednesday:
+      add_category_path:
+        - Wednesday
+      keywords:
+        - miercoles
+        - wednesday
+
+    E_T:
+      add_category_path:
+        - E.T.
+      keywords:
+        - e.t.
+        - extraterrestre
+
+    Gremlins:
+      add_category_path:
+        - Gremlins
+      keywords:
+        - gremlins
+        - gizmo
+
+    The_Conjuring_Universe:
+      add_category_path:
+        - The Conjuring Universe
+      keywords:
+        - the conjuring universe
+        - annabelle
+
+    Beetlejuice:
+      add_category_path:
+        - Beetlejuice
+      keywords:
+        - beetlejuice
+        - bio exorcist
+
+    Barrio_Sesamo:
+      add_category_path:
+        - Barrio Sesamo
+      keywords:
+        - barrio sesamo
+        - blas
+        - epi
+
+    Pesadilla_en_Elm_Street:
+      add_category_path:
+        - Pesadilla en Elm Street
+      keywords:
+        - freddy krueger
+        - pesadilla en elm street
+
+    Regreso_al_Futuro:
+      add_category_path:
+        - Regreso al Futuro
+      keywords:
+        - regreso al futuro
+        - time machine
+
+    Universal_Monsters:
+      add_category_path:
+        - Universal Monsters
+      keywords:
+        - universal monsters
+        - dracula
+        - hombre invisible
+        - wolfman
+        - frankenstein
+
+    It:
+      add_category_path:
+        - It
+      keywords:
+        - pennywise
+        - it 2017
+
+    El_Planeta_de_los_Simios:
+      add_category_path:
+        - El Planeta de los Simios
+      keywords:
+        - planeta de los simios
+        - dr. zais
+        - general ursus
+        - gorilla soldier
+
+    Dinosaurs:
+      add_category_path:
+        - Dinosaurs
+      keywords:
+        - dinosaurs
+        - baby sinclair
+        - earl sinclair
+
+    Marvel:
+      add_category_path:
+        - Marvel
+      keywords:
+        - marvel
+        - taskmaster
+        - black widow
+        - deadpool
+        - skrull
+        - morbius
+        - mysterio
+        - green goblin
+        - iron man
+        - capitan america
+        - spiderman
+        - chasm
+
+    El_Senor_de_los_Anillos:
+      add_category_path:
+        - El Señor de los Anillos
+      keywords:
+        - el señor de los anillos
+        - aragorn
+        - merry
+        - pippin
+        - moria orc
+
+    DC_Comics:
+      add_category_path:
+        - DC Comics
+      keywords:
+        - dc comics
+        - batman
+        - robin
+
+    Bruce_Lee:
+      add_category_path:
+        - Bruce Lee
+      keywords:
+        - bruce lee
+
+    Alien:
+      add_category_path:
+        - Alien
+      keywords:
+        - alien
+
+    KISS:
+      add_category_path:
+        - KISS
+      keywords:
+        - kiss
+        - the demon
+
+    Masters_of_the_Universe:
+      add_category_path:
+        - Masters of the Universe
+      keywords:
+        - masters of the universe
+        - he man
+
+    Demon_Slayer:
+      add_category_path:
+        - Demon Slayer
+      keywords:
+        - demon slayer
+        - kimetsu no yaiba
+        - inosuke
+        - tanjiro
+
+    Disney_Villains:
+      add_category_path:
+        - Disney Villains
+      keywords:
+        - disney villains
+        - maleficent
+
+    Oasis:
+      add_category_path:
+        - Oasis
+      keywords:
+        - oasis
+        - liam gallagher
+
+    Avatar:
+      add_category_path:
+        - Avatar
+      keywords:
+        - avatar
+        - jake sully
+
+    Pokemon:
+      add_category_path:
+        - Pokemon
+      keywords:
+        - pokemon
+        - growlithe
+
+    Disney_Princesas:
+      add_category_path:
+        - Disney Princesas
+      keywords:
+        - disney princesas
+        - mulan
+
+    Five_Nights_at_Freddys:
+      add_category_path:
+        - Five Nights at Freddys
+      keywords:
+        - five nights at freddys
+        - withered golden freddy
+
+    Wicked:
+      add_category_path:
+        - Wicked
+      keywords:
+        - wicked
+        - elphaba

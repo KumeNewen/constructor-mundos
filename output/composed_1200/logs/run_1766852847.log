@@ -1,0 +1,22 @@
+2025-12-27 17:27:27,462 | INFO | LOG=C:\Users\maria\Desktop\KumeScrapers\output\composed_1200\logs\run_1766852847.log
+2025-12-27 17:27:27,471 | INFO | CSV_IN=C:\Users\maria\Desktop\KumeScrapers\exports\woo_master_final.csv
+2025-12-27 17:27:27,471 | INFO | CSV_OUT=C:\Users\maria\Desktop\KumeScrapers\exports\woo_master_final_BG.csv
+2025-12-27 17:27:27,471 | INFO | BACKGROUNDS_DIR=C:\Users\maria\Desktop\KumeScrapers\backgrounds
+2025-12-27 17:27:27,472 | INFO | OUTPUT_DIR=C:\Users\maria\Desktop\KumeScrapers\output\composed_1200
+2025-12-27 17:27:29,184 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:31,449 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:32,813 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:34,178 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:35,506 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:36,865 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:38,284 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:40,003 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:42,736 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:44,192 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:45,484 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:46,915 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:52,234 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:53,541 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:54,815 | ERROR | REMOVE.BG FAIL: 402 | {"errors":[{"title":"Insufficient credits","code":"insufficient_credits"}]}
+2025-12-27 17:27:54,819 | INFO | FIN | TOTAL=15 | OK=0 | SKIP=0 | FAIL=15
+2025-12-27 17:27:54,820 | INFO | COMPOSED_DIR=C:\Users\maria\Desktop\KumeScrapers\output\composed_1200\composed
