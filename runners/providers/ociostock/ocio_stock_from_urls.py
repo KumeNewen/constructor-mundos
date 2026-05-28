@@ -343,6 +343,42 @@ def scrape(page, url):
 
         pass
 
+    # =========================
+    # AVAILABILITY
+    # =========================
+
+    availability = "instock"
+    availability_date = ""
+
+    try:
+
+        availability_raw = page.locator("#availability").get_attribute("data-content")
+
+        if availability_raw == "preorder":
+
+            availability = "preorder"
+
+            try:
+
+                availability_date = page.locator(
+                    "#AVAILABILITY_DETAILS"
+                ).inner_text().strip()
+
+                availability_date = availability_date.replace("/", "-")
+
+                parts = availability_date.split("-")
+
+                if len(parts) == 3:
+                    availability_date = f"{parts[2]}{parts[1]}{parts[0]}"
+
+            except:
+
+                availability_date = ""
+
+    except:
+
+        pass
+
     return {
 
         "Tipo": "simple",
@@ -354,8 +390,8 @@ def scrape(page, url):
         "Precio normal": price,
         "Imágenes": ",".join(dedupe(images)),
         "URL externa": url,
-        "Meta: kume_gmc_availability": "",
-        "Meta: kume_gmc_availability_date": ""
+        "Meta: kume_gmc_availability": availability,
+        "Meta: kume_gmc_availability_date": availability_date
 
     }
 
