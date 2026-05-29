@@ -132,6 +132,21 @@ def build_meta(row):
             "value": gtin
         })
 
+    availability = row.get("Meta: kume_gmc_availability", "").strip()
+    availability_date = row.get("Meta: kume_gmc_availability_date", "").strip()
+
+    if availability == "preorder":
+        meta.append({
+            "key": "kume_type",
+            "value": "preventa"
+        })
+
+    if availability_date:
+        meta.append({
+            "key": "kume_date",
+            "value": availability_date[:10]
+        })
+
     return meta
 
 # =========================
