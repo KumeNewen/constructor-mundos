@@ -2838,3 +2838,138 @@ EDICIONES_LIMITADAS:
         - dungeons and dragons
         - d&d
 
+    Disney:
+      add_category_path:
+        - Disney
+      keywords:
+        - disney
+
+    Lilo_Stitch:
+      add_category_path:
+        - Disney
+        - Lilo & Stitch
+      keywords:
+        - lilo
+        - stitch
+
+    Bluey:
+      add_category_path:
+        - Series TV
+        - Bluey
+      keywords:
+        - bluey
+
+    Harry_Potter:
+      add_category_path:
+        - Harry Potter
+      keywords:
+        - harry potter
+
+    Jurassic_Park:
+      add_category_path:
+        - Jurassic Park
+      keywords:
+        - jurassic park
+
+    Sonic:
+      add_category_path:
+        - Videojuegos
+        - Sonic
+      keywords:
+        - sonic
+
+    Metal_Gear_Solid:
+      add_category_path:
+        - Videojuegos
+        - Metal Gear Solid
+      keywords:
+        - metal gear solid
+        - solid snake
+        - liquid snake
+        - snake
+
+    Mob_Psycho_100:
+      add_category_path:
+        - Anime
+        - Mob Psycho 100
+      keywords:
+        - mob psycho
+
+    Minecraft:
+      add_category_path:
+        - Videojuegos
+        - Minecraft
+      keywords:
+        - minecraft
+
+    Marvel:
+      add_category_path:
+        - Marvel
+      keywords:
+        - marvel
+
+    DC_Comics:
+      add_category_path:
+        - DC Comics
+      keywords:
+        - dc comics
+        - midnighter
+
+    Minions:
+      add_category_path:
+        - Minions
+      keywords:
+        - minions
+
+    M3GAN:
+      add_category_path:
+        - Cine Terror
+        - M3GAN
+      keywords:
+        - m3gan
+
+    Skully:
+      add_category_path:
+        - Skully
+      keywords:
+        - skully
+
+    Star_Wars:
+      add_category_path:
+        - Star Wars
+      keywords:
+        - mandalorian
+        - grogu
+        - rotta hutt
+
+    Magic_The_Gathering:
+      add_category_path:
+        - TCG
+        - Magic The Gathering
+      keywords:
+        - magic the gathering
+        - strixhaven
+        - duskmourn
+        - secret lair
+        - fallout
+        - the hobbit
+
+    TCG_Factory:
+      add_category_path:
+        - Juegos de Mesa
+      keywords:
+        - tcg factory
+
+    Ravensburger:
+      add_category_path:
+        - Juegos de Mesa
+      keywords:
+        - ravensburger
+
+    ThinkFun:
+      add_category_path:
+        - Juegos de Mesa
+      keywords:
+        - thinkfun
+        - escape the room    
+

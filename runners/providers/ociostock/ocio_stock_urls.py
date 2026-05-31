@@ -189,7 +189,7 @@ def collect_products(page, url):
 
     page.wait_for_timeout(1000)
 
-    for _ in range(10):
+    for _ in range(2):
 
         try:
 

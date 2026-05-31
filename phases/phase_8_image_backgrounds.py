@@ -2,6 +2,7 @@ import csv
 import sys
 import re
 import hashlib
+import random
 from pathlib import Path
 import unicodedata
 import requests
@@ -12,6 +13,14 @@ from PIL import Image
 # -----------------------------
 BASE_DIR = Path(__file__).resolve().parent.parent
 BACKGROUNDS_DIR = BASE_DIR / "backgrounds"
+FALLBACKS = [
+    BACKGROUNDS_DIR / "BG_1200x1200_COLECCIONISMO_KUME_NEO.png",
+    BACKGROUNDS_DIR / "BG_1200x1200_FUTURISTA_KUME_NEO.png",
+    BACKGROUNDS_DIR / "BG_1200x1200_ENERGIA_KUME_NEO.png",
+    BACKGROUNDS_DIR / "BG_1200x1200_GALERIA_KUME_NEO.png"
+]
+
+fallback_index = 0
 OUTPUT_DIR = BASE_DIR / "output"
 CACHE_DIR = OUTPUT_DIR / "cache"
 COMPOSED_DIR = OUTPUT_DIR / "composed"
@@ -83,20 +92,29 @@ def download(url, dest):
 # BACKGROUND
 # -----------------------------
 def pick_background(category_cell):
-    if not category_cell:
-        return None
 
-    cats = re.split(r"[>,/|,]+", category_cell)
-    cats_norm = [norm(c) for c in cats if c.strip()]
+    global fallback_index
 
-    for bg in BACKGROUNDS_DIR.glob("*"):
-        bg_key = norm(bg.stem)
-        for c in cats_norm:
-            if bg_key in c or c in bg_key:
-                return bg
+    if category_cell:
 
-    bgs = list(BACKGROUNDS_DIR.glob("*.png"))
-    return bgs[0] if bgs else None
+        cats = re.split(r"[>,/|,]+", category_cell)
+        cats_norm = [norm(c) for c in cats if c.strip()]
+
+        for bg in BACKGROUNDS_DIR.glob("*"):
+
+            bg_key = norm(bg.stem)
+
+            for c in cats_norm:
+
+                if bg_key in c or c in bg_key:
+
+                    return bg
+
+    bg = FALLBACKS[fallback_index]
+
+    fallback_index = (fallback_index + 1) % len(FALLBACKS)
+
+    return bg
 
 # -----------------------------
 # REMOVE BG
