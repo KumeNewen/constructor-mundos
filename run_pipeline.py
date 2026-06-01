@@ -10,7 +10,7 @@ PHASES_DIR = BASE_DIR / "phases"
 OUTPUT = BASE_DIR / "output"
 
 # 🔴 MANTENER
-LIMIT = "3"
+LIMIT = "5"
 
 def run_cmd(cmd, cwd=None):
     print(f"\n🚀 Ejecutando: {' '.join(map(str, cmd))}")
