@@ -140,4 +140,16 @@ def run():
 
 # =========================
 if __name__ == "__main__":
-    run()
+
+    while True:
+
+        try:
+            print("\n🚀 INICIO STOCK SYNC\n")
+            run()
+            print("\n✅ FIN STOCK SYNC\n")
+
+        except Exception as e:
+            print(f"\n❌ ERROR CRÍTICO: {e}\n")
+
+        print("😴 Esperando 48 horas...")
+        time.sleep(172800)
