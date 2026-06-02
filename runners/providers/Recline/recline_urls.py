@@ -355,11 +355,11 @@ def scrape_all(output_file):
 
             while True:
 
-                url = (
-                    category
-                    if page_num == 1
-                    else f"{category}?pag={page_num}"
-                )
+                if page_num == 1:
+                    url = category
+                else:
+                    separador = "&" if "?" in category else "?"
+                    url = f"{category}{separador}pag={page_num}"
 
                 try:
 
