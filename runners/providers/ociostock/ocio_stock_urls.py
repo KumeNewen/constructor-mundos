@@ -25,7 +25,7 @@ BASE_DIR = Path(__file__).resolve().parent
 # 🔥 PERFIL REAL PERSISTENTE
 USER_DATA_DIR = f"{BASE_PATH}/playwright_profiles/ociostock" if BASE_PATH else r"C:\KumeProfiles\OcioStockProfile"
 
-WAIT = 2500
+WAIT = 8000
 
 # =========================
 # ENV LOGIN
@@ -109,7 +109,7 @@ def ensure_logged(page):
         # 🔥 ABRIR LOGIN DESPLEGABLE
         page.locator("#atitLoginTop").click()
 
-        page.wait_for_timeout(2000)
+        page.wait_for_timeout(7000)
 
         # 🔥 USERNAME
         page.locator('input[type="text"]').first.fill(OCIO_USER)
@@ -120,7 +120,7 @@ def ensure_logged(page):
         # 🔥 LOGIN
         page.locator("text=ENTRAR").click()
 
-        page.wait_for_timeout(5000)
+        page.wait_for_timeout(7000)
 
         # 🔥 VERIFICAR LOGIN
         page.goto("https://www.ociostock.com/")
@@ -151,7 +151,7 @@ def collect_products(page, url):
 
         page.goto(
             url,
-            wait_until="domcontentloaded",
+            wait_until="networkidle",
             timeout=60000
         )
 
@@ -189,17 +189,26 @@ def collect_products(page, url):
 
     page.wait_for_timeout(1000)
 
-    for _ in range(2):
+    stable_rounds = 0
+    last_count = 0
 
-        try:
+    for _ in range(200):
 
-            page.mouse.wheel(0, 3000)
+        page.mouse.wheel(0, 5000)
 
-            page.wait_for_timeout(1200)
+        page.wait_for_timeout(5000)
 
-        except:
+        current_count = page.locator('a[href*="-p-"]').count()
 
-            pass
+        if current_count == last_count:
+            stable_rounds += 1
+        else:
+            stable_rounds = 0
+
+        if stable_rounds >= 5:
+            break
+
+        last_count = current_count
 
     try:
 
