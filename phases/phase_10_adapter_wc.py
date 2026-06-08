@@ -218,10 +218,6 @@ def to_compact(dt):
 
 def main(csv_95_path, csv_5_path, out_path):
 
-    meta_95 = read_gmc_meta_raw(csv_95_path)
-    meta_5  = read_gmc_meta_raw(csv_5_path)
-    meta_availability = meta_95["Meta: kume_gmc_availability"] or meta_5["Meta: kume_gmc_availability"]
-
     h95, d95, _ = read_csv_rows(csv_95_path)
     h5,  d5,  _ = read_csv_rows(csv_5_path)
 
@@ -277,7 +273,19 @@ def main(csv_95_path, csv_5_path, out_path):
                 elif col == "GTIN, UPC, EAN o ISBN":
                     row.append(sku)
                 elif col == "Meta: kume_gmc_availability":
-                    row.append(meta_availability)
+
+                    v = base.get(
+                        "Meta: kume_gmc_availability",
+                        ""
+                    )
+
+                    if not _norm(v):
+                        v = extra.get(
+                            "Meta: kume_gmc_availability",
+                            ""
+                        )
+
+                    row.append(v)
                 elif col == "Meta: kume_gmc_availability_date":
                     row.append(to_iso_full(dt))
                 elif col == "Meta: kume_date":
