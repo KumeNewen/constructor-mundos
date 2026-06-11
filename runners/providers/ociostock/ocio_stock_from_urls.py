@@ -3,6 +3,8 @@ import re
 import csv
 import sys
 import json
+import requests
+from requests.auth import HTTPBasicAuth
 from urllib.parse import urljoin
 from pathlib import Path
 
@@ -35,6 +37,30 @@ load_dotenv()
 
 OCIO_USER = os.getenv("OCIOSTOCK_USER")
 OCIO_PASSWORD = os.getenv("OCIOSTOCK_PASSWORD")
+
+WC_URL = "https://www.kume-newen.com/wp-json/wc/v3/products"
+WC_KEY = "ck_2276132c0015ae7c606ec2558024885be9169ea8"
+WC_SECRET = "cs_0e0852dab2f116075a8518eef9d9b7b5ec817835"
+
+
+def sku_exists(sku):
+
+    try:
+
+        r = requests.get(
+            WC_URL,
+            params={"sku": sku.replace("'", "")},
+            auth=HTTPBasicAuth(WC_KEY, WC_SECRET),
+            timeout=10
+        )
+
+        data = r.json()
+
+        return len(data) > 0
+
+    except:
+
+        return False
 
 # =========================
 # HELPERS
@@ -297,6 +323,12 @@ def scrape(page, url):
     sku = f"'{ean}" if ean else ""
     ean_excel = f"'{ean}" if ean else ""
 
+    if sku and sku_exists(sku):
+
+        print(f"⏭ SKU YA EXISTE: {sku}")
+
+        return None
+
     images = []
 
     try:
@@ -406,10 +438,6 @@ def run(json_file, output_csv, limit):
 
         urls = json.load(f)
 
-    # 🔥 LIMIT
-    if limit > 0:
-
-        urls = urls[:limit]
 
     with sync_playwright() as p:
 
@@ -427,6 +455,8 @@ def run(json_file, output_csv, limit):
         ensure_logged(page)
 
         results = []
+
+        new_products_found = 0
 
         for i in range(0, len(urls), MAX_TABS):
 
@@ -446,9 +476,27 @@ def run(json_file, output_csv, limit):
 
                     results.append(data)
 
+                    new_products_found += 1
+
+                    if limit > 0 and new_products_found >= limit:
+
+                        break
+
                 pge.close()
 
             print(f"[{min(i + MAX_TABS, len(urls))}/{len(urls)}]")
+
+            if limit > 0 and new_products_found >= limit:
+
+                break
+
+        if not results:
+
+            print("⚠️ NO SE HAN ENCONTRADO PRODUCTOS NUEVOS")
+
+            context.close()
+
+            return
 
         with open(
             output_csv,
