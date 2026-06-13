@@ -3,6 +3,8 @@ import re
 import csv
 import sys
 import json
+import requests
+from requests.auth import HTTPBasicAuth
 
 from pathlib import Path
 from playwright.sync_api import sync_playwright
@@ -34,6 +36,30 @@ load_dotenv()
 
 RECLINE_USER = os.getenv("RECLINE_USER")
 RECLINE_PASSWORD = os.getenv("RECLINE_PASSWORD")
+
+WC_URL = "https://www.kume-newen.com/wp-json/wc/v3/products"
+WC_KEY = "ck_2276132c0015ae7c606ec2558024885be9169ea8"
+WC_SECRET = "cs_0e0852dab2f116075a8518eef9d9b7b5ec817835"
+
+
+def sku_exists(sku):
+
+    try:
+
+        r = requests.get(
+            WC_URL,
+            params={"sku": sku.replace("'", "")},
+            auth=HTTPBasicAuth(WC_KEY, WC_SECRET),
+            timeout=10
+        )
+
+        data = r.json()
+
+        return len(data) > 0
+
+    except:
+
+        return False
 
 # =========================
 # HELPERS
@@ -421,6 +447,12 @@ def scrape(page, url):
     sku = f"'{ean}" if ean else ""
     ean_excel = f"'{ean}" if ean else ""
 
+    if sku and sku_exists(sku):
+
+        print(f"⏭ SKU YA EXISTE: {sku}")
+
+        return None
+
     preorder = "in_stock"
     preorder_date = ""
 
@@ -490,7 +522,7 @@ def run(json_file, output_csv, limit):
         encoding="utf-8"
     ) as f:
 
-        urls = json.load(f)[:limit]
+        urls = json.load(f)
 
     if not urls:
 
@@ -526,6 +558,8 @@ def run(json_file, output_csv, limit):
 
         results = []
 
+        new_products_found = 0
+
         for i in range(0, len(urls), MAX_TABS):
 
             batch = urls[i:i + MAX_TABS]
@@ -558,21 +592,31 @@ def run(json_file, output_csv, limit):
 
                     results.append(data)
 
+                    new_products_found += 1
+
+                    if limit > 0 and new_products_found >= limit:
+
+                        break
+
                 page_tab.close()
 
             print(
                 f"[{min(i + MAX_TABS, len(urls))}/{len(urls)}]"
             )
 
+            if limit > 0 and new_products_found >= limit:
+
+                break
+
         if not results:
 
             print(
-                "❌ No se ha scrapeado ningún producto"
+                "⚠️ NO SE HAN ENCONTRADO PRODUCTOS NUEVOS"
             )
 
             context.close()
 
-            sys.exit(1)
+            return
 
         with open(
             output_csv,

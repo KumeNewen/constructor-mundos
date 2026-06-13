@@ -48,32 +48,65 @@ def detectar_marca(nombre, brand_rules):
     return ""
 
 def generar_etiquetas(nombre, marca, categoria):
-    nombre_limpio = clean_text(nombre)
 
-    partes = []
-    partes.append("figura")
+    etiquetas = []
+
+    etiquetas.append("figura")
+    etiquetas.append("coleccionismo")
 
     if marca:
-        partes.append(marca)
+        etiquetas.append(marca)
+
+    franquicia = ""
 
     if ">" in categoria:
-        partes.append(categoria.split(">")[-1].strip())
+        franquicia = categoria.split(">")[-1].strip()
+
+    if franquicia:
+        etiquetas.append(franquicia)
+
+    nombre_limpio = clean_text(nombre)
 
     palabras = nombre_limpio.split()
-    palabras = [p for p in palabras if len(p) > 3]
 
-    personaje = " ".join(palabras[:2])
+    personaje_tokens = []
+
+    for p in palabras:
+
+        np = normalize(p)
+
+        if np in {
+            "figura",
+            "funko",
+            "pop",
+            "mega",
+            "vinyl",
+            "super",
+            "sized",
+            "rides",
+            "deluxe",
+            "edition",
+            "exclusive"
+        }:
+            continue
+
+        personaje_tokens.append(p)
+
+    personaje = " ".join(personaje_tokens[:3]).strip()
+
     if personaje:
-        partes.append(personaje)
+        etiquetas.append(personaje)
 
     final = []
-    for p in partes:
-        p = clean_text(p)
-        if p and p not in final:
-            final.append(p)
+
+    for e in etiquetas:
+
+        e = clean_text(e)
+
+        if e and e.lower() not in [x.lower() for x in final]:
+            final.append(e)
 
     return ", ".join(final)
-
 def limpiar_tokens(texto):
     texto = re.sub(r"\b(figura)\s+\1\b", r"\1", texto, flags=re.IGNORECASE)
     texto = re.sub(r"\b(minix)\s+\1\b", r"\1", texto, flags=re.IGNORECASE)
@@ -91,7 +124,19 @@ def detectar_elementos(nombre, categoria, marca):
         franquicia = ""
 
     palabras = base.split()
-    personaje = palabras[0] if palabras else ""
+
+    stopwords_nombre = {
+        "figura", "producto", "pop", "funko", "star", "wars",
+        "marvel", "disney", "anime", "manga", "cm", "the"
+    }
+
+    personaje_tokens_tmp = [
+        p for p in palabras
+        if normalize(p) not in stopwords_nombre
+        and not re.match(r"^\d+$", p)
+    ]
+
+    personaje = " ".join(personaje_tokens_tmp[:3]).strip()
 
     tipo = ""
     if "figura" in normalize(base):
@@ -145,7 +190,7 @@ def main():
 
         base_nombre, personaje, franquicia, marca_txt, tipo = detectar_elementos(nombre_original, categoria, marca)
 
-        variante = i % 4
+        variante = i % 8
 
         # 🔥 NOMBRES ORDENADOS (SOLO REORDENAR LO YA EXISTENTE)
         base = clean_text(nombre_original)
@@ -190,12 +235,19 @@ def main():
         personaje_txt = " ".join(personaje_tokens).strip()
 
         partes_nombre = []
+
         if tipo_token:
             partes_nombre.append(tipo_token)
-        if franquicia:
-            partes_nombre.append(franquicia)
+
+        if marca and normalize(marca) not in normalize(" ".join(partes_nombre)):
+            partes_nombre.append(marca)
+
         if personaje_txt:
             partes_nombre.append(personaje_txt)
+
+        if franquicia:
+            partes_nombre.append(franquicia)
+
         if extra:
             partes_nombre.append(extra)
 
@@ -207,31 +259,41 @@ def main():
 
         # 🔥 DESCRIPCIONES PRO (LARGAS Y SIN FALLOS)
         if variante == 0:
-            if franquicia:
-                descripcion = f"{nuevo_nombre}. Producto diseñado dentro del universo de {franquicia}, orientado a coleccionistas que valoran la coherencia estética, la fidelidad conceptual y la integración dentro de colecciones temáticas bien construidas. Esta pieza permite mantener continuidad visual con otros elementos del mismo universo, facilitando configuraciones equilibradas tanto a nivel expositivo como organizativo. Su presencia aporta identidad al conjunto y refuerza el carácter global de la colección."
-            else:
-                descripcion = f"{nuevo_nombre}. Producto diseñado para coleccionistas que buscan coherencia estética, integración visual y consistencia dentro de sus colecciones. Su diseño permite combinarlo fácilmente con otros elementos, aportando equilibrio, continuidad y una identidad clara dentro de cualquier conjunto."
+            descripcion = f"{nuevo_nombre}. Figura coleccionable de {personaje_txt or personaje or franquicia or 'cultura pop'}, vinculada al universo {franquicia or 'coleccionista'}. Una pieza pensada para fans que buscan ampliar su colección con un producto reconocible, fácil de exponer y coherente con otros artículos de la misma línea."
 
         elif variante == 1:
-            if franquicia:
-                descripcion = f"{nuevo_nombre}. Artículo basado en el universo de {franquicia}, pensado para construir colecciones sólidas, coherentes y visualmente alineadas. Su diseño facilita la integración con otras piezas relacionadas, permitiendo ampliar el conjunto sin romper la armonía ni la lógica estética del universo representado."
-            else:
-                descripcion = f"{nuevo_nombre}. Artículo orientado a la construcción de colecciones coherentes y bien estructuradas. Su diseño permite integrarlo fácilmente en distintos conjuntos, manteniendo siempre una línea estética clara y consistente."
+            descripcion = f"{nuevo_nombre}. Producto orientado a coleccionistas de {franquicia or 'figuras y merchandising'}, ideal para quienes buscan una pieza temática con presencia visual clara. Encaja bien en vitrinas, estanterías y composiciones junto a otros personajes relacionados."
 
         elif variante == 2:
-            if franquicia:
-                descripcion = f"{nuevo_nombre}. Pieza representativa del universo de {franquicia}, desarrollada para coleccionistas que buscan una representación visual sólida y alineada con su temática. Permite organizar colecciones con sentido, creando conjuntos visualmente equilibrados donde cada elemento cumple una función dentro del conjunto global."
-            else:
-                descripcion = f"{nuevo_nombre}. Pieza pensada para colecciones estructuradas, donde cada elemento mantiene coherencia con el resto. Su diseño facilita la creación de conjuntos visuales equilibrados y bien definidos."
+            descripcion = f"{nuevo_nombre}. Figura pensada para fans de {personaje_txt or franquicia or 'la cultura pop'} que quieren reforzar su colección con una pieza específica y reconocible. Su formato permite integrarla fácilmente dentro de colecciones de cine, series, anime, videojuegos o cultura pop."
+
+        elif variante == 3:
+            descripcion = f"{nuevo_nombre}. Coleccionable centrado en {personaje_txt or franquicia or 'un personaje destacado'}, adecuado para ampliar colecciones temáticas y crear conjuntos visualmente coherentes. Una opción interesante tanto para exposición personal como para regalo."
+
+        elif variante == 4:
+            descripcion = f"{nuevo_nombre}. Figura de colección relacionada con {franquicia or 'la cultura pop'}, pensada para fans que valoran piezas identificables, ordenadas y fáciles de combinar. Aporta variedad al conjunto y ayuda a completar líneas de colección."
+
+        elif variante == 5:
+            descripcion = f"{nuevo_nombre}. Pieza coleccionable de {personaje_txt or franquicia or 'merchandising'}, con enfoque visual y temático para quienes buscan ampliar su colección con productos reconocibles. Funciona bien como complemento dentro de una selección más amplia."
+
+        elif variante == 6:
+            descripcion = f"{nuevo_nombre}. Artículo de colección pensado para seguidores de {franquicia or 'universos populares'}, especialmente útil para completar vitrinas, estanterías o espacios dedicados a personajes y sagas favoritas."
 
         else:
-            if franquicia:
-                descripcion = f"{nuevo_nombre}. Producto enfocado en fans del universo de {franquicia} que buscan consolidar su colección con piezas coherentes y bien integradas. Su diseño permite mantener consistencia visual, facilitando la creación de espacios temáticos donde todos los elementos encajan de forma natural."
-            else:
-                descripcion = f"{nuevo_nombre}. Producto pensado para consolidar colecciones mediante piezas coherentes y bien integradas. Su diseño favorece la consistencia visual y la construcción de conjuntos equilibrados."
+            descripcion = f"{nuevo_nombre}. Producto coleccionable con presencia clara para exposición, regalo o ampliación de colección. Una figura pensada para fans que buscan piezas temáticas, reconocibles y fáciles de integrar con otros productos relacionados."
+
+        descripcion_corta = ""
+
+        if franquicia and personaje_txt:
+            descripcion_corta = f"{nuevo_nombre}. Figura coleccionable de {personaje_txt} dentro del universo {franquicia}, pensada para fans y coleccionistas."
+        elif franquicia:
+            descripcion_corta = f"{nuevo_nombre}. Figura coleccionable del universo {franquicia}, ideal para ampliar una colección temática."
+        else:
+            descripcion_corta = f"{nuevo_nombre}. Figura coleccionable pensada para completar colecciones de cultura pop, cine, anime o gaming."
 
         # SOLO ESTO SE TOCA
         row[4] = nuevo_nombre
+        row[8] = descripcion_corta
         row[9] = descripcion
 
         # TODO LO DEMÁS INTACTO
