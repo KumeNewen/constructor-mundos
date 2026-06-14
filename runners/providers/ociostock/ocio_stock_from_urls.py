@@ -209,18 +209,29 @@ def ensure_logged(page):
 
         page.wait_for_timeout(1500)
 
-        # 🔥 ABRIR LOGIN
-        page.locator("#atitLoginTop").click()
+        try:
+            if page.locator("#atitLoginTop").count() > 0:
+                page.locator("#atitLoginTop").click()
+                page.wait_for_timeout(2000)
+        except:
+            pass
 
-        page.wait_for_timeout(2000)
+        try:
+            user_input = page.locator('input[type="text"]').first
 
-        # 🔥 USERNAME
-        page.locator('input[type="text"]').first.fill(OCIO_USER)
+            if not user_input.input_value().strip():
+                user_input.fill(OCIO_USER)
+        except:
+            pass
 
-        # 🔥 PASSWORD
-        page.locator('input[type="password"]').first.fill(OCIO_PASSWORD)
+        try:
+            pass_input = page.locator('input[type="password"]').first
 
-        # 🔥 LOGIN
+            if not pass_input.input_value().strip():
+                pass_input.fill(OCIO_PASSWORD)
+        except:
+            pass
+
         page.locator("text=ENTRAR").click()
 
         page.wait_for_timeout(5000)
