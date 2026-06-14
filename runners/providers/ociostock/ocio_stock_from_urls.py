@@ -168,6 +168,8 @@ def ensure_logged(page):
     page.goto("https://www.ociostock.com/", timeout=60000)
     page.wait_for_timeout(3000)
 
+    page.screenshot(path="01_inicio.png")
+
     # ✅ YA LOGUEADO
     if is_logged(page):
 
@@ -208,12 +210,13 @@ def ensure_logged(page):
             pass
 
         page.wait_for_timeout(1500)
+        page.wait_for_load_state("networkidle")
 
         try:
 
             login_btn = page.locator("#atitLoginTop")
 
-            if login_btn.count() > 0:
+            if login_btn.count() > 0 and login_btn.first.is_visible():
 
                 try:
                     login_btn.first.click(timeout=3000)
@@ -240,6 +243,8 @@ def ensure_logged(page):
         except:
             pass
 
+        page.wait_for_load_state("networkidle")
+
         try:
 
             entrar = page.locator("text=ENTRAR")
@@ -251,6 +256,8 @@ def ensure_logged(page):
             pass
 
         page.wait_for_timeout(5000)
+
+        page.screenshot(path="02_despues_login.png")
 
         # 🔥 VERIFICAR LOGIN
         page.goto("https://www.ociostock.com/")
