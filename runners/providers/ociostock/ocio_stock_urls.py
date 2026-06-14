@@ -23,7 +23,6 @@ from ocio_stock_config import ALLOWED_CATEGORIES
 BASE_DIR = Path(__file__).resolve().parent
 
 # 🔥 PERFIL REAL PERSISTENTE
-USER_DATA_DIR = f"{BASE_PATH}/playwright_profiles/ociostock" if BASE_PATH else r"C:\KumeProfiles\OcioStockProfile"
 
 WAIT = 8000
 
@@ -241,12 +240,13 @@ def run(output_file):
     with sync_playwright() as p:
 
         # 🔥 CHROME REAL + PERFIL PERSISTENTE
-        context = p.chromium.launch_persistent_context(
-            user_data_dir=USER_DATA_DIR,
+        browser = p.chromium.launch(
             channel="chrome",
             headless=HEADLESS,
             args=["--start-maximized"]
         )
+
+        context = browser.new_context()
 
         page = (
             context.pages[0]
