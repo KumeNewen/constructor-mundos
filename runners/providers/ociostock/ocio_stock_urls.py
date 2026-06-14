@@ -106,7 +106,7 @@ def ensure_logged(page):
         page.wait_for_timeout(1500)
 
         # 🔥 ABRIR LOGIN DESPLEGABLE
-        page.locator("#atitLoginTop").click()
+        page.locator("#atitLoginTop").click(force=True, timeout=30000)
 
         page.wait_for_timeout(7000)
 
