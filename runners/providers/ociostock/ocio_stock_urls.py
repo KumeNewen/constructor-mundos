@@ -107,6 +107,7 @@ def ensure_logged(page):
         page.wait_for_timeout(1500)
 
         # 🔥 ABRIR LOGIN DESPLEGABLE
+        page.screenshot(path="ociostock_vps.png")
         page.locator("#atitLoginTop").click()
 
         page.wait_for_timeout(7000)
