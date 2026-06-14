@@ -3,8 +3,6 @@ import re
 import csv
 import sys
 import json
-import requests
-from requests.auth import HTTPBasicAuth
 from urllib.parse import urljoin
 from pathlib import Path
 
@@ -37,30 +35,6 @@ load_dotenv()
 
 OCIO_USER = os.getenv("OCIOSTOCK_USER")
 OCIO_PASSWORD = os.getenv("OCIOSTOCK_PASSWORD")
-
-WC_URL = "https://www.kume-newen.com/wp-json/wc/v3/products"
-WC_KEY = "ck_2276132c0015ae7c606ec2558024885be9169ea8"
-WC_SECRET = "cs_0e0852dab2f116075a8518eef9d9b7b5ec817835"
-
-
-def sku_exists(sku):
-
-    try:
-
-        r = requests.get(
-            WC_URL,
-            params={"sku": sku.replace("'", "")},
-            auth=HTTPBasicAuth(WC_KEY, WC_SECRET),
-            timeout=10
-        )
-
-        data = r.json()
-
-        return len(data) > 0
-
-    except:
-
-        return False
 
 # =========================
 # HELPERS
@@ -168,8 +142,6 @@ def ensure_logged(page):
     page.goto("https://www.ociostock.com/", timeout=60000)
     page.wait_for_timeout(3000)
 
-    page.screenshot(path="01_inicio.png")
-
     # ✅ YA LOGUEADO
     if is_logged(page):
 
@@ -210,54 +182,22 @@ def ensure_logged(page):
             pass
 
         page.wait_for_timeout(1500)
-        page.wait_for_load_state("networkidle")
 
-        try:
+        # 🔥 ABRIR LOGIN
+        page.locator("#atitLoginTop").click()
 
-            login_btn = page.locator("#atitLoginTop")
+        page.wait_for_timeout(2000)
 
-            if login_btn.count() > 0 and login_btn.first.is_visible():
+        # 🔥 USERNAME
+        page.locator('input[type="text"]').first.fill(OCIO_USER)
 
-                try:
-                    login_btn.first.click(timeout=3000)
-                    page.wait_for_timeout(2000)
-                except:
-                    pass
+        # 🔥 PASSWORD
+        page.locator('input[type="password"]').first.fill(OCIO_PASSWORD)
 
-        except:
-            pass
-
-        try:
-            user_input = page.locator('input[type="text"]').first
-
-            if not user_input.input_value().strip():
-                user_input.fill(OCIO_USER)
-        except:
-            pass
-
-        try:
-            pass_input = page.locator('input[type="password"]').first
-
-            if not pass_input.input_value().strip():
-                pass_input.fill(OCIO_PASSWORD)
-        except:
-            pass
-
-        page.wait_for_load_state("networkidle")
-
-        try:
-
-            entrar = page.locator("text=ENTRAR")
-
-            if entrar.count() > 0:
-                entrar.first.click(timeout=5000)
-
-        except:
-            pass
+        # 🔥 LOGIN
+        page.locator("text=ENTRAR").click()
 
         page.wait_for_timeout(5000)
-
-        page.screenshot(path="02_despues_login.png")
 
         # 🔥 VERIFICAR LOGIN
         page.goto("https://www.ociostock.com/")
@@ -356,12 +296,6 @@ def scrape(page, url):
 
     sku = f"'{ean}" if ean else ""
     ean_excel = f"'{ean}" if ean else ""
-
-    if sku and sku_exists(sku):
-
-        print(f"⏭ SKU YA EXISTE: {sku}")
-
-        return None
 
     images = []
 
@@ -472,6 +406,10 @@ def run(json_file, output_csv, limit):
 
         urls = json.load(f)
 
+    # 🔥 LIMIT
+    if limit > 0:
+
+        urls = urls[:limit]
 
     with sync_playwright() as p:
 
@@ -489,8 +427,6 @@ def run(json_file, output_csv, limit):
         ensure_logged(page)
 
         results = []
-
-        new_products_found = 0
 
         for i in range(0, len(urls), MAX_TABS):
 
@@ -510,27 +446,9 @@ def run(json_file, output_csv, limit):
 
                     results.append(data)
 
-                    new_products_found += 1
-
-                    if limit > 0 and new_products_found >= limit:
-
-                        break
-
                 pge.close()
 
             print(f"[{min(i + MAX_TABS, len(urls))}/{len(urls)}]")
-
-            if limit > 0 and new_products_found >= limit:
-
-                break
-
-        if not results:
-
-            print("⚠️ NO SE HAN ENCONTRADO PRODUCTOS NUEVOS")
-
-            context.close()
-
-            return
 
         with open(
             output_csv,

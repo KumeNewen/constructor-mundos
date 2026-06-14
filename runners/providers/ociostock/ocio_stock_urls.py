@@ -23,6 +23,7 @@ from ocio_stock_config import ALLOWED_CATEGORIES
 BASE_DIR = Path(__file__).resolve().parent
 
 # 🔥 PERFIL REAL PERSISTENTE
+USER_DATA_DIR = f"{BASE_PATH}/playwright_profiles/ociostock" if BASE_PATH else r"C:\KumeProfiles\OcioStockProfile"
 
 WAIT = 8000
 
@@ -61,8 +62,8 @@ def is_logged(page):
 
 def ensure_logged(page):
 
-    page.goto("https://www.ociostock.com/#1", timeout=60000)
-    page.wait_for_timeout(5000)
+    page.goto("https://www.ociostock.com/", timeout=60000)
+    page.wait_for_timeout(3000)
 
     # ✅ SESIÓN YA VÁLIDA
     if is_logged(page):
@@ -106,6 +107,9 @@ def ensure_logged(page):
         page.wait_for_timeout(1500)
 
         # 🔥 ABRIR LOGIN DESPLEGABLE
+        page.locator("#atitLoginTop").click()
+
+        page.wait_for_timeout(7000)
 
         # 🔥 USERNAME
         page.locator('input[type="text"]').first.fill(OCIO_USER)
@@ -237,13 +241,12 @@ def run(output_file):
     with sync_playwright() as p:
 
         # 🔥 CHROME REAL + PERFIL PERSISTENTE
-        browser = p.chromium.launch(
+        context = p.chromium.launch_persistent_context(
+            user_data_dir=USER_DATA_DIR,
             channel="chrome",
             headless=HEADLESS,
             args=["--start-maximized"]
         )
-
-        context = browser.new_context()
 
         page = (
             context.pages[0]
