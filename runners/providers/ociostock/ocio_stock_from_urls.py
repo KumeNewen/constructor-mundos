@@ -210,9 +210,17 @@ def ensure_logged(page):
         page.wait_for_timeout(1500)
 
         try:
-            if page.locator("#atitLoginTop").count() > 0:
-                page.locator("#atitLoginTop").click()
-                page.wait_for_timeout(2000)
+
+            login_btn = page.locator("#atitLoginTop")
+
+            if login_btn.count() > 0:
+
+                try:
+                    login_btn.first.click(timeout=3000)
+                    page.wait_for_timeout(2000)
+                except:
+                    pass
+
         except:
             pass
 
@@ -232,7 +240,15 @@ def ensure_logged(page):
         except:
             pass
 
-        page.locator("text=ENTRAR").click()
+        try:
+
+            entrar = page.locator("text=ENTRAR")
+
+            if entrar.count() > 0:
+                entrar.first.click(timeout=5000)
+
+        except:
+            pass
 
         page.wait_for_timeout(5000)
 
