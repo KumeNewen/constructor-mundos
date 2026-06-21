@@ -1,9 +1,27 @@
 import csv
 import sys
+from pathlib import Path
+
+# =========================================================
+# 🔥 IMPORTACIÓN DE LOGGER_CONFIG
+# =========================================================
+RAIZ_PROYECTO = Path(__file__).resolve().parents[1]
+if str(RAIZ_PROYECTO) not in sys.path:
+    sys.path.insert(0, str(RAIZ_PROYECTO))
+
+try:
+    from logger_config import setup_logger
+except ImportError as e:
+    print(f"❌ Error importando logger_config. Ruta buscada: {RAIZ_PROYECTO}")
+    sys.exit(1)
+
+# =========================
+# LOGGER
+# =========================
+logger = setup_logger("phase_6_scoring")
 
 
 def open_csv(path):
-
     with open(path, "r", encoding="utf-8-sig") as f:
         lines = f.readlines()
 
@@ -21,16 +39,13 @@ def open_csv(path):
 
 
 def find_col(headers, name):
-
     for i, h in enumerate(headers):
         if h and name.lower() in h.lower():
             return i
-
     return None
 
 
 def to_float(v):
-
     try:
         return float(v.replace(",", "."))
     except:
@@ -42,7 +57,6 @@ def format_num(v):
 
 
 def score_margin(m):
-
     if m >= 12:
         return 40
     elif m >= 8:
@@ -56,7 +70,6 @@ def score_margin(m):
 
 
 def score_margin_pct(p):
-
     if p >= 35:
         return 30
     elif p >= 25:
@@ -68,7 +81,6 @@ def score_margin_pct(p):
 
 
 def score_price(p):
-
     if p < 10:
         return 5
     elif p < 25:
@@ -82,9 +94,13 @@ def score_price(p):
 
 
 def main():
+    logger.info("🚀 INICIO FASE 6 (PRODUCT SCORING)")
 
     input_csv = sys.argv[1]
     output_csv = sys.argv[2]
+
+    logger.info(f"📁 Input: {input_csv}")
+    logger.info(f"📁 Output: {output_csv}")
 
     rows, delimiter, sep_line = open_csv(input_csv)
 
@@ -98,13 +114,14 @@ def main():
         price_col = find_col(headers, "regular price")
 
     if price_col is None:
-        print("No se encontró columna de precio")
+        logger.error("No se encontró columna de precio")
         return
 
     headers.append("product_score")
 
-    for i in range(1, len(rows)):
+    productos_procesados = 0
 
+    for i in range(1, len(rows)):
         row = rows[i]
 
         margen = to_float(row[margen_col])
@@ -112,22 +129,22 @@ def main():
         price = to_float(row[price_col])
 
         score = 0
-
         score += score_margin(margen)
         score += score_margin_pct(pct)
         score += score_price(price)
 
         row.append(format_num(score))
+        productos_procesados += 1
 
     with open(output_csv, "w", encoding="utf-8-sig", newline="") as f:
-
         if sep_line:
             f.write(sep_line)
 
         writer = csv.writer(f, delimiter=delimiter)
         writer.writerows(rows)
 
-    print("OK scoring terminado")
+    logger.info(f"✅ FASE 6 COMPLETADA - Productos procesados: {productos_procesados}")
+    logger.info(f"📁 Salida: {output_csv}")
 
 
 if __name__ == "__main__":

@@ -1,6 +1,25 @@
 import csv
 import sys
 import re
+from pathlib import Path
+
+# =========================================================
+# 🔥 IMPORTACIÓN DE LOGGER_CONFIG
+# =========================================================
+RAIZ_PROYECTO = Path(__file__).resolve().parents[1]
+if str(RAIZ_PROYECTO) not in sys.path:
+    sys.path.insert(0, str(RAIZ_PROYECTO))
+
+try:
+    from logger_config import setup_logger
+except ImportError as e:
+    print(f"❌ Error importando logger_config. Ruta buscada: {RAIZ_PROYECTO}")
+    sys.exit(1)
+
+# =========================
+# LOGGER
+# =========================
+logger = setup_logger("phase_3_pricing")
 
 
 def open_csv(path):
@@ -18,9 +37,7 @@ def open_csv(path):
     return rows, delimiter
 
 
-# 🔴 NUEVA FUNCIÓN CORRECTA
 def find_price_column(headers):
-
     # 1. coincidencia EXACTA
     for i, h in enumerate(headers):
         if h and h.strip().lower() == "precio normal":
@@ -70,29 +87,33 @@ def format_price(p):
 
 
 def main():
+    logger.info("🚀 INICIO FASE 3 (PRICING)")
 
     input_csv = sys.argv[1]
     output_csv = sys.argv[2]
 
+    logger.info(f"📁 Input: {input_csv}")
+    logger.info(f"📁 Output: {output_csv}")
+
+    # Asegurar que el directorio de salida existe
+    Path(output_csv).parent.mkdir(parents=True, exist_ok=True)
+
     rows, delimiter = open_csv(input_csv)
 
     if not rows or len(rows) < 2:
-        print("❌ CSV vacío o inválido")
-        sys.exit()
+        logger.error("CSV vacío o inválido")
+        sys.exit(1)
 
     headers = rows[0]
-
-    # 🔴 USO CORRECTO
     price_col = find_price_column(headers)
 
     if price_col is None:
-        print("❌ columna precio no encontrada")
-        sys.exit()
+        logger.error("Columna 'Precio normal' no encontrada")
+        sys.exit(1)
 
-    total = 0
+    total_actualizados = 0
 
     for i in range(1, len(rows)):
-
         row = rows[i]
 
         if len(row) <= price_col:
@@ -103,6 +124,7 @@ def main():
         if pvp is None:
             continue
 
+        # Aplicar factor según tramo
         if pvp < 25:
             factor = 0.83
         elif pvp < 60:
@@ -118,13 +140,14 @@ def main():
         final = int(final) + 0.99
 
         row[price_col] = format_price(final)
-        total += 1
+        total_actualizados += 1
 
     with open(output_csv, "w", encoding="utf-8-sig", newline="") as f:
         writer = csv.writer(f, delimiter=delimiter)
         writer.writerows(rows)
 
-    print(f"OK terminado - precios actualizados: {total}")
+    logger.info(f"✅ FASE 3 COMPLETADA - Precios actualizados: {total_actualizados}")
+    logger.info(f"📁 Salida: {output_csv}")
 
 
 if __name__ == "__main__":

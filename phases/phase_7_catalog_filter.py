@@ -1,5 +1,24 @@
 import csv
 import sys
+from pathlib import Path
+
+# =========================================================
+# 🔥 IMPORTACIÓN DE LOGGER_CONFIG
+# =========================================================
+RAIZ_PROYECTO = Path(__file__).resolve().parents[1]
+if str(RAIZ_PROYECTO) not in sys.path:
+    sys.path.insert(0, str(RAIZ_PROYECTO))
+
+try:
+    from logger_config import setup_logger
+except ImportError as e:
+    print(f"❌ Error importando logger_config. Ruta buscada: {RAIZ_PROYECTO}")
+    sys.exit(1)
+
+# =========================
+# LOGGER
+# =========================
+logger = setup_logger("phase_7_catalog_filter")
 
 
 def open_csv(path):
@@ -41,20 +60,25 @@ def to_float(v):
 
 
 def main():
+    logger.info("🚀 INICIO FASE 7 (FILTRO DE CATÁLOGO POR SCORE)")
+
     input_csv = sys.argv[1]
     output_csv = sys.argv[2]
+
+    logger.info(f"📁 Input: {input_csv}")
+    logger.info(f"📁 Output: {output_csv}")
 
     rows, delimiter, sep_line = open_csv(input_csv)
 
     if not rows:
-        print("CSV vacío")
+        logger.error("CSV vacío")
         return
 
     headers = rows[0]
     score_col = find_col(headers, "product_score")
 
     if score_col is None:
-        print("No se encontró product_score")
+        logger.error("No se encontró la columna 'product_score'")
         return
 
     clean_rows = [headers]
@@ -94,10 +118,11 @@ def main():
         writer = csv.writer(f, delimiter=delimiter)
         writer.writerows(clean_rows)
 
-    print("OK catalog filter terminado")
-    print("productos evaluados:", originales)
-    print("productos mantenidos:", mantenidos)
-    print("productos eliminados:", eliminados)
+    logger.info(f"✅ FASE 7 COMPLETADA")
+    logger.info(f"   - Productos evaluados: {originales}")
+    logger.info(f"   - Productos mantenidos (score >= 20): {mantenidos}")
+    logger.info(f"   - Productos eliminados: {eliminados}")
+    logger.info(f"📁 Salida: {output_csv}")
 
 
 if __name__ == "__main__":

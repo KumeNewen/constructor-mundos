@@ -1212,8 +1212,8 @@ VIDEOJUEGOS:
       - Videojuegos
       - Otros Videojuegos
 
-EDICIONES_LIMITADAS:
-  woocommerce_root: "Ediciones Limitadas"
+OVERLAYS:
+  woocommerce_root: "Overlays"
 
   detection:
     mode: "overlay"
@@ -2971,5 +2971,4 @@ EDICIONES_LIMITADAS:
         - Juegos de Mesa
       keywords:
         - thinkfun
-        - escape the room    
-
+        - escape the room

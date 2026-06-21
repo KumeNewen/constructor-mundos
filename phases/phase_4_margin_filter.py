@@ -1,9 +1,27 @@
 import csv
 import sys
+from pathlib import Path
+
+# =========================================================
+# 🔥 IMPORTACIÓN DE LOGGER_CONFIG
+# =========================================================
+RAIZ_PROYECTO = Path(__file__).resolve().parents[1]
+if str(RAIZ_PROYECTO) not in sys.path:
+    sys.path.insert(0, str(RAIZ_PROYECTO))
+
+try:
+    from logger_config import setup_logger
+except ImportError as e:
+    print(f"❌ Error importando logger_config. Ruta buscada: {RAIZ_PROYECTO}")
+    sys.exit(1)
+
+# =========================
+# LOGGER
+# =========================
+logger = setup_logger("phase_4_margin")
 
 
 def open_csv(path):
-
     with open(path, "r", encoding="utf-8-sig") as f:
         lines = f.readlines()
 
@@ -19,16 +37,13 @@ def open_csv(path):
 
 
 def find_col(headers, name):
-
     for i, h in enumerate(headers):
         if h and name.lower() in h.lower():
             return i
-
     return None
 
 
 def to_float(v):
-
     try:
         return float(v.replace(",", "."))
     except:
@@ -40,7 +55,6 @@ def format_price(p):
 
 
 def get_ratio(price):
-
     if price < 10:
         return 1.45
     elif price < 25:
@@ -54,21 +68,24 @@ def get_ratio(price):
 
 
 def main():
+    logger.info("🚀 INICIO FASE 4 (MARGEN ESTIMADO)")
 
     input_csv = sys.argv[1]
     output_csv = sys.argv[2]
+
+    logger.info(f"📁 Input: {input_csv}")
+    logger.info(f"📁 Output: {output_csv}")
 
     rows, delimiter = open_csv(input_csv)
 
     headers = rows[0]
 
     price_col = find_col(headers, "precio normal")
-
     if price_col is None:
         price_col = find_col(headers, "regular price")
 
     if price_col is None:
-        print("No se encontró columna de precio")
+        logger.error("No se encontró columna de precio")
         return
 
     insert_pos = price_col + 1
@@ -78,11 +95,16 @@ def main():
     headers.insert(insert_pos + 2, "margen_pct")
     headers.insert(insert_pos + 3, "ratio_coste")
 
-    for i in range(1, len(rows)):
+    productos_procesados = 0
 
+    for i in range(1, len(rows)):
         row = rows[i]
 
         if len(row) <= price_col:
+            row.insert(insert_pos, "")
+            row.insert(insert_pos + 1, "")
+            row.insert(insert_pos + 2, "")
+            row.insert(insert_pos + 3, "")
             continue
 
         pvp = to_float(row[price_col])
@@ -95,11 +117,8 @@ def main():
             continue
 
         ratio = get_ratio(pvp)
-
         coste = pvp / ratio
-
         precio_final = pvp
-
         margen = precio_final - coste
 
         if precio_final > 0:
@@ -111,13 +130,14 @@ def main():
         row.insert(insert_pos + 1, format_price(margen))
         row.insert(insert_pos + 2, format_price(margen_pct))
         row.insert(insert_pos + 3, format_price(ratio))
+        productos_procesados += 1
 
     with open(output_csv, "w", encoding="utf-8-sig", newline="") as f:
-
         writer = csv.writer(f, delimiter=delimiter)
         writer.writerows(rows)
 
-    print("OK cost estimator terminado")
+    logger.info(f"✅ FASE 4 COMPLETADA - Productos procesados: {productos_procesados}")
+    logger.info(f"📁 Salida: {output_csv}")
 
 
 if __name__ == "__main__":
